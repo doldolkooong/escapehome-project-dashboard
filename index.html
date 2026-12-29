@@ -56,7 +56,15 @@ h3,.dash-head h2,.simple-api-group-head h3{font-size:16px;font-weight:600;line-h
 @media(max-width:760px){body{font-size:14px}.heading h1{font-size:22px}.brand strong{font-size:15px}.brand small,.header-date{font-size:12px}.nav-btn{font-size:14px}.metric-value{font-size:26px}.metric-label{font-size:13px}.btn,.btn.tiny{font-size:12px}.table-wrap table{font-size:13px}.simple-api-endpoint .api-path{font-size:12px}.record-field p{font-size:14px}}
 @media print{body{font-size:11px}.heading h1{font-size:23px}.metric-value{font-size:22px}.table-wrap table,table,.record-field p{font-size:11px}.simple-api-row{padding:7px 10px}}
 
-</style></head><body>
+</style><style>
+/* Backend implementation register · isolated from legacy pages */
+.be-register{color:#17202e;min-width:0}.be-register .heading{margin-bottom:16px}.be-meta{display:flex;flex-wrap:wrap;gap:8px 20px;padding:10px 14px;border:1px solid #dce3ec;background:#fff;font-size:13px;margin-bottom:16px}.be-meta code{overflow-wrap:anywhere;font-size:12px}.be-kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:0 0 16px}.be-kpi{background:white;border:1px solid #dce3ec;border-top:3px solid #3155a5;border-radius:6px;padding:12px 13px;min-width:0}.be-kpi small{display:block;font-size:12px}.be-kpi strong{display:block;font-size:23px;font-weight:700;color:#234e9d;line-height:1.35;margin-top:4px;overflow-wrap:anywhere}.be-kpi span{font-size:12px;color:#566274;display:block;margin-top:4px}.be-nav{display:flex;flex-wrap:wrap;gap:5px;padding:9px;background:white;border:1px solid #dce3ec;margin:16px 0}.be-nav button{border:1px solid transparent;border-radius:4px;background:white;color:#344256;font-weight:600;font-size:13px;padding:8px 11px}.be-nav button.active{background:#edf3ff;color:#244da1;border-color:#c9d8f2}.be-notice{border-left:3px solid #3155a5;background:#f0f4fa;padding:10px 14px;line-height:1.6;font-size:13px;margin:12px 0}.be-summary{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;font-size:13px;padding:10px 14px;border:1px solid #dce3ec;background:white;margin:12px 0}.be-summary strong{color:#234e9d}.be-filters{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0}.be-filters input,.be-filters select{min-width:0;border:1px solid #dce3ec;border-radius:5px;background:#fff;padding:8px 10px;font-size:14px}.be-filters input{flex:1;min-width:180px}.be-api-table{width:100%;border-collapse:collapse;background:white;table-layout:fixed;font-size:13px}.be-api-table th,.be-api-table td{padding:11px 10px;border-bottom:1px solid #e4e8ef;text-align:left;vertical-align:top;overflow-wrap:anywhere}.be-api-table th{background:#f4f6fa;color:#475569;font-size:12px;font-weight:600}.be-api-table .be-group td{background:#edf2f9;color:#24477e;font-weight:700;padding:9px 12px}.be-api-row{cursor:pointer}.be-api-row:hover,.be-api-row[aria-expanded=true]{background:#f3f7ff}.be-api-toggle{background:none;border:0;padding:0;text-align:left;font-weight:650;color:#214d9e;cursor:pointer;font-size:13px;overflow-wrap:anywhere;white-space:normal}.be-api-toggle span{display:inline-block;margin-right:5px}.be-api-table code,.be-file-table code,.be-path{font:12px/1.6 ui-monospace,SFMono-Regular,Consolas,monospace;overflow-wrap:anywhere;white-space:normal}.be-method{font-size:11px;font-weight:700;color:#234e9d;display:block;margin-bottom:3px}.be-detail-cell{padding:0!important;background:#f7f9fc}.be-detail{padding:18px 20px;border-left:3px solid #3155a5}.be-detail h3{font-size:15px;margin:14px 0 8px}.be-detail p{font-size:13px;margin:6px 0}.be-checks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:1px solid #dce3ec;background:#fff;margin:10px 0}.be-check{display:flex;gap:8px;align-items:flex-start;min-width:0;padding:10px;border-bottom:1px solid #e5e9ef;font-size:13px;cursor:pointer}.be-check input{accent-color:#3155a5;width:17px;height:17px;margin:2px 0 0;flex:none}.be-check small{display:block;font-size:12px;color:#5c687a}.be-file-fold{background:#fff;border:1px solid #dce3ec;border-radius:4px;margin:8px 0;overflow:hidden}.be-file-fold summary{padding:10px 12px;font-size:14px;font-weight:600;cursor:pointer;color:#24477e}.be-file-fold[open] summary{border-bottom:1px solid #dce3ec}.be-file-table{width:100%;border-collapse:collapse;font-size:13px;table-layout:fixed}.be-file-table th,.be-file-table td{padding:9px 12px;text-align:left;vertical-align:top;border-bottom:1px solid #e5e9ef;overflow-wrap:anywhere}.be-file-table th{background:#f4f6fa;font-size:12px;color:#475569}.be-file-table td:last-child,.be-file-table th:last-child{width:16%}.be-file-table td:nth-child(2),.be-file-table th:nth-child(2){width:11%}.be-file-table td:first-child,.be-file-table th:first-child{width:39%}.be-file-table a{color:#234e9d;font-weight:600;overflow-wrap:anywhere;text-decoration:none}.be-file-table a:hover{text-decoration:underline}.be-file-table small{display:block;font-size:11px;overflow-wrap:anywhere;line-height:1.45;margin-top:3px}.be-table-wrap{border:1px solid #dce3ec;border-radius:6px;overflow-x:auto;background:white}.be-link{color:#234e9d;text-decoration:none;font-weight:600}.be-link:hover{text-decoration:underline}.be-status{font-size:12px;color:#526174}.be-status.confirmed{color:#234e9d;font-weight:600}.be-subhead{margin:20px 0 8px;font-size:17px}.be-test-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.be-plain-table{width:100%;border-collapse:collapse;font-size:14px;background:white}.be-plain-table th,.be-plain-table td{padding:10px 12px;border-bottom:1px solid #e4e8ef;text-align:left;overflow-wrap:anywhere}.be-plain-table th{background:#f4f6fa;font-size:12px;color:#475569}.be-plain-table tr:last-child td{border-bottom:0}.be-mini{font-size:12px;color:#526174}.be-count{font-variant-numeric:tabular-nums;white-space:nowrap}.be-register .be-empty{padding:22px;background:white;border:1px solid #dce3ec;color:#526174;text-align:center}.be-register .be-tbd{font-size:11px;color:#526174;display:block}.be-prlinks{display:flex;gap:8px;flex-wrap:wrap}.be-register button:focus-visible,.be-register input:focus-visible,.be-register summary:focus-visible{outline:2px solid #3155a5;outline-offset:2px}
+@media(max-width:1050px){.be-kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.be-api-table{min-width:780px}.be-checks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.be-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.be-kpi strong{font-size:21px}.be-meta{font-size:12px}.be-nav{gap:3px}.be-nav button{padding:7px 8px;font-size:12px}.be-api-table{min-width:0;display:block}.be-api-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.be-api-table tbody,.be-api-table .be-group,.be-api-table .be-group td,.be-api-table .be-detail-row,.be-api-table .be-detail-cell{display:block;width:100%}.be-api-table .be-api-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:7px 10px;border-bottom:1px solid #e4e8ef;gap:0 9px}.be-api-table .be-api-row td{display:block;border:0;padding:5px 0;min-width:0}.be-api-row td:nth-child(2),.be-api-row td:nth-child(3){grid-column:1/-1}.be-api-row td:nth-child(4){grid-row:1;grid-column:2;text-align:right}.be-api-row td:nth-child(5){grid-column:1;grid-row:4}.be-api-row td:nth-child(6){grid-column:2;grid-row:4;text-align:right}.be-detail{padding:12px 10px}.be-checks{grid-template-columns:repeat(2,minmax(0,1fr))}.be-file-table th,.be-file-table td{padding:7px 5px;font-size:12px}.be-file-table small{font-size:10px}.be-file-table td:first-child,.be-file-table th:first-child{width:43%}.be-file-table td:nth-child(2),.be-file-table th:nth-child(2){width:12%}.be-file-table td:last-child,.be-file-table th:last-child{width:15%}.be-test-grid{grid-template-columns:1fr}.be-filters select{max-width:100%}.be-register .heading{display:block}.be-plain-table{font-size:12px}.be-plain-table th,.be-plain-table td{padding:8px 6px}}
+.be-detail-row[hidden]{display:none!important}.be-register .be-api-table tr[aria-expanded=true] .be-api-toggle{color:#17438d}
+
+</style>
+</head><body>
 <header class="top"><div class="brand"><span class="logo" aria-hidden="true">EH</span><div><strong>본가탈출 <span class="brand-divider">|</span> 프로젝트 관리 대시보드</strong><small>청년 맞춤형 AI 독립생활 설계 · 2팀</small></div></div><div class="actions"><span class="header-date" id="headerDate"></span><button class="btn" id="printBtn">인쇄 / PDF</button><details class="data-menu"><summary class="btn">데이터 관리 <span aria-hidden="true">▾</span></summary><div class="data-popup"><button class="btn" id="importBtn">JSON 불러오기</button><button class="btn" id="jsonBtn">JSON 백업</button><button class="btn primary" id="htmlBtn">HTML 내보내기</button></div></details><input type="file" id="importFile" accept=".json,application/json" hidden></div></header>
 <div class="navigation"><nav id="nav" class="nav" aria-label="프로젝트 메뉴"></nav></div>
 <div class="subbar"><div id="archive" class="subnav" aria-label="세부 메뉴"></div><div class="week-control"><label for="weekSelect">조회 주차</label><select id="weekSelect"></select></div></div>
@@ -64,6 +72,1734 @@ h3,.dash-head h2,.simple-api-group-head h3{font-size:16px;font-weight:600;line-h
 <dialog class="dialog" id="editor"><form id="editForm"><div class="dialog-head"><h2 id="editorTitle"></h2><p class="small muted">공개 사이트에 공유할 수 있는 내용만 입력하세요. 저장은 현재 브라우저에만 적용됩니다.</p></div><div id="editorFields" class="dialog-body"></div><div class="dialog-body" style="padding-top:0;padding-bottom:0"><div id="error" class="error" role="alert"></div></div><div class="dialog-foot"><button type="button" id="deleteBtn" class="btn danger" hidden>삭제</button><button type="button" id="cancelBtn" class="btn">취소</button><button class="btn primary" type="submit">저장</button></div></form></dialog><div id="toast" class="toast" role="status"></div>
 <script type="application/json" id="api-catalog">
 [{"id": "API-001", "sourceId": "API-001", "kind": "external", "group": "회원가입 및 인증", "method": "POST", "path": "/api/v1/auth/register", "description": "회원가입 [1차 제외]", "auth": "공개", "scope": "1차 제외", "page": 3, "owner": "백엔드"}, {"id": "API-002", "sourceId": "API-002", "kind": "external", "group": "회원가입 및 인증", "method": "POST", "path": "/api/v1/auth/login", "description": "로그인 [1차 제외]", "auth": "공개", "scope": "1차 제외", "page": 3, "owner": "백엔드"}, {"id": "API-003", "sourceId": "API-003", "kind": "external", "group": "회원가입 및 인증", "method": "POST", "path": "/api/v1/auth/refresh", "description": "토큰 재발급", "auth": "공개", "scope": "목표 계약", "page": 3, "owner": "백엔드"}, {"id": "API-004", "sourceId": "API-004", "kind": "external", "group": "회원가입 및 인증", "method": "POST", "path": "/api/v1/auth/logout", "description": "로그아웃", "auth": "회원", "scope": "목표 계약", "page": 3, "owner": "백엔드"}, {"id": "API-115", "sourceId": "API-115", "kind": "external", "group": "회원가입 및 인증", "method": "POST", "path": "/api/v1/auth/kakao", "description": "카카오 로그인 및 회원가입", "auth": "공개", "scope": "목표 계약", "page": 3, "owner": "백엔드"}, {"id": "TBD-KAKAO-START", "sourceId": "TBD-KAKAO-START", "kind": "external", "group": "회원가입 및 인증", "method": "POST", "path": "/api/v1/auth/kakao/start", "description": "카카오 인증 시작 [임시 ID]", "auth": "공개", "scope": "임시 ID", "page": 3, "owner": "백엔드"}, {"id": "API-005", "sourceId": "API-005", "kind": "external", "group": "사용자 관리", "method": "GET", "path": "/api/v1/users/me", "description": "내 정보 조회", "auth": "회원", "scope": "목표 계약", "page": 3, "owner": "백엔드"}, {"id": "API-006", "sourceId": "API-006", "kind": "external", "group": "사용자 관리", "method": "PATCH", "path": "/api/v1/users/me", "description": "내 정보 수정", "auth": "회원", "scope": "목표 계약", "page": 3, "owner": "백엔드"}, {"id": "TBD-DELETION-START", "sourceId": "TBD-DELETION-START", "kind": "external", "group": "사용자 관리", "method": "POST", "path": "/api/v1/users/me/deletion-reauth/start", "description": "탈퇴 재인증 시작 [임시 ID]", "auth": "회원", "scope": "임시 ID", "page": 3, "owner": "백엔드"}, {"id": "TBD-DELETION-REAUTH", "sourceId": "TBD-DELETION-REAUTH", "kind": "external", "group": "사용자 관리", "method": "POST", "path": "/api/v1/users/me/deletion-reauth", "description": "탈퇴 재인증 완료 [임시 ID]", "auth": "회원", "scope": "임시 ID", "page": 3, "owner": "백엔드"}, {"id": "API-007", "sourceId": "API-007", "kind": "external", "group": "사용자 관리", "method": "DELETE", "path": "/api/v1/users/me", "description": "회원 탈퇴", "auth": "회원", "scope": "목표 계약", "page": 3, "owner": "백엔드"}, {"id": "API-066", "sourceId": "API-066", "kind": "external", "group": "AI 챗봇", "method": "POST", "path": "/api/v1/chats", "description": "챗봇 대화 세션 생성", "auth": "회원", "scope": "목표 계약", "page": 3, "owner": "백엔드"}, {"id": "API-067", "sourceId": "API-067", "kind": "external", "group": "AI 챗봇", "method": "GET", "path": "/api/v1/chats", "description": "대화 목록 조회", "auth": "회원", "scope": "목표 계약", "page": 3, "owner": "백엔드"}, {"id": "API-068", "sourceId": "API-068", "kind": "external", "group": "AI 챗봇", "method": "POST", "path": "/api/v1/chats/{chat_id}/messages", "description": "사용자 메시지 전송 및 AI 응답", "auth": "회원", "scope": "목표 계약", "page": 3, "owner": "백엔드"}, {"id": "API-069", "sourceId": "API-069", "kind": "external", "group": "AI 챗봇", "method": "GET", "path": "/api/v1/chats/{chat_id}/messages", "description": "대화 내역 조회", "auth": "회원", "scope": "목표 계약", "page": 3, "owner": "백엔드"}, {"id": "API-070", "sourceId": "API-070", "kind": "external", "group": "AI 챗봇", "method": "DELETE", "path": "/api/v1/chats/{chat_id}", "description": "대화 삭제", "auth": "회원", "scope": "목표 계약", "page": 3, "owner": "백엔드"}, {"id": "API-108", "sourceId": "API-108", "kind": "external", "group": "AI 챗봇", "method": "GET", "path": "/api/v1/chats/{chat_id}/context", "description": "챗봇 대화 컨텍스트 조회 (설계안) [검토]", "auth": "회원", "scope": "검토", "page": 3, "owner": "백엔드"}, {"id": "API-109", "sourceId": "API-109", "kind": "external", "group": "AI 챗봇", "method": "PATCH", "path": "/api/v1/chats/{chat_id}/context", "description": "챗봇 대화 컨텍스트 수정 (설계안) [검토]", "auth": "회원", "scope": "검토", "page": 3, "owner": "백엔드"}, {"id": "API-008", "sourceId": "API-008", "kind": "external", "group": "독립생활 설계", "method": "POST", "path": "/api/v1/designs", "description": "독립생활 설계 생성", "auth": "회원", "scope": "목표 계약", "page": 4, "owner": "백엔드"}, {"id": "API-009", "sourceId": "API-009", "kind": "external", "group": "독립생활 설계", "method": "GET", "path": "/api/v1/designs", "description": "저장된 설계 목록 조회", "auth": "회원", "scope": "목표 계약", "page": 4, "owner": "백엔드"}, {"id": "API-010", "sourceId": "API-010", "kind": "external", "group": "독립생활 설계", "method": "GET", "path": "/api/v1/designs/{design_id}", "description": "독립생활 설계 상세 조회", "auth": "회원", "scope": "목표 계약", "page": 4, "owner": "백엔드"}, {"id": "API-011", "sourceId": "API-011", "kind": "external", "group": "독립생활 설계", "method": "PATCH", "path": "/api/v1/designs/{design_id}", "description": "자산·소득 등 설계 정보 수정", "auth": "회원", "scope": "목표 계약", "page": 4, "owner": "백엔드"}, {"id": "API-012", "sourceId": "API-012", "kind": "external", "group": "독립생활 설계", "method": "PUT", "path": "/api/v1/designs/{design_id}/expenses", "description": "사용자 지출 정보 등록 및 변경", "auth": "회원", "scope": "목표 계약", "page": 4, "owner": "백엔드"}, {"id": "API-013", "sourceId": "API-013", "kind": "external", "group": "독립생활 설계", "method": "PUT", "path": "/api/v1/designs/{design_id}/location", "description": "희망 지역 및 통근 조건 설정", "auth": "회원", "scope": "목표 계약", "page": 4, "owner": "백엔드"}, {"id": "API-014", "sourceId": "API-014", "kind": "external", "group": "독립생활 설계", "method": "PUT", "path": "/api/v1/designs/{design_id}/housing-conditions", "description": "희망 주거 조건 설정", "auth": "회원", "scope": "목표 계약", "page": 4, "owner": "백엔드"}, {"id": "API-015", "sourceId": "API-015", "kind": "external", "group": "독립생활 설계", "method": "GET", "path": "/api/v1/expense-guides", "description": "참고 생활비 가이드 조회", "auth": "회원", "scope": "목표 계약", "page": 4, "owner": "백엔드"}, {"id": "API-016", "sourceId": "API-016", "kind": "external", "group": "독립생활 설계", "method": "POST", "path": "/api/v1/designs/{design_id}/missing-expenses/check", "description": "누락된 지출 항목 확인", "auth": "회원", "scope": "목표 계약", "page": 4, "owner": "백엔드"}, {"id": "API-017", "sourceId": "API-017", "kind": "external", "group": "독립생활 설계", "method": "POST", "path": "/api/v1/designs/{design_id}/calculate", "description": "독립생활 비용 및 가용 예산 계산", "auth": "회원", "scope": "목표 계약", "page": 4, "owner": "백엔드"}, {"id": "API-018", "sourceId": "API-018", "kind": "external", "group": "독립생활 설계", "method": "POST", "path": "/api/v1/designs/{design_id}/revisions", "description": "독립생활 설계 확정 및 버전 생성", "auth": "회원", "scope": "목표 계약", "page": 4, "owner": "백엔드"}, {"id": "API-019", "sourceId": "API-019", "kind": "external", "group": "독립생활 설계", "method": "GET", "path": "/api/v1/designs/{design_id}/revisions", "description": "독립생활 설계 버전 목록 조회", "auth": "회원", "scope": "목표 계약", "page": 4, "owner": "백엔드"}, {"id": "TBD-MEMBER-BUDGET-COMPARE", "sourceId": "TBD-MEMBER-BUDGET-COMPARE", "kind": "external", "group": "독립생활 설계", "method": "POST", "path": "/api/v1/designs/{design_id}/budget/compare", "description": "회원 시장 월세 비교 [임시 ID]", "auth": "회원", "scope": "임시 ID", "page": 4, "owner": "백엔드"}, {"id": "API-105", "sourceId": "API-105", "kind": "external", "group": "라이프스타일 및 가중치", "method": "POST", "path": "/api/v1/designs/{design_id}/lifestyle/questions", "description": "생활유형 질문 생성", "auth": "회원", "scope": "목표 계약", "page": 4, "owner": "백엔드"}, {"id": "API-106", "sourceId": "API-106", "kind": "external", "group": "라이프스타일 및 가중치", "method": "POST", "path": "/api/v1/designs/{design_id}/lifestyle/analyze", "description": "생활유형 분석 및 가중치 제안", "auth": "회원", "scope": "목표 계약", "page": 4, "owner": "백엔드"}, {"id": "API-027", "sourceId": "API-027", "kind": "external", "group": "라이프스타일 및 가중치", "method": "PUT", "path": "/api/v1/designs/{design_id}/weights", "description": "사용자 추천 가중치 설정 및 수정", "auth": "회원", "scope": "목표 계약", "page": 4, "owner": "백엔드"}, {"id": "TBD-WEIGHTS-LAST", "sourceId": "TBD-WEIGHTS-LAST", "kind": "external", "group": "라이프스타일 및 가중치", "method": "GET", "path": "/api/v1/users/me/weights/latest", "description": "최근 확정 가중치 조회 [임시 ID]", "auth": "회원", "scope": "임시 ID", "page": 4, "owner": "백엔드"}, {"id": "API-026", "sourceId": "API-026", "kind": "external", "group": "추천 작업 및 결과", "method": "POST", "path": "/api/v1/recommendations/candidates", "description": "추천 후보 행정동 사전 조회", "auth": "회원", "scope": "목표 계약", "page": 5, "owner": "백엔드"}, {"id": "API-028", "sourceId": "API-028", "kind": "external", "group": "추천 작업 및 결과", "method": "POST", "path": "/api/v1/recommendations", "description": "맞춤형 주거지역 추천 요청", "auth": "회원", "scope": "목표 계약", "page": 5, "owner": "백엔드"}, {"id": "API-029", "sourceId": "API-029", "kind": "external", "group": "추천 작업 및 결과", "method": "GET", "path": "/api/v1/recommendations/{job_id}", "description": "추천 작업 상태 및 진행률 조회", "auth": "회원", "scope": "목표 계약", "page": 5, "owner": "백엔드"}, {"id": "API-030", "sourceId": "API-030", "kind": "external", "group": "추천 작업 및 결과", "method": "GET", "path": "/api/v1/recommendations/{job_id}/items", "description": "추천 순위 및 지역 목록 조회", "auth": "회원", "scope": "목표 계약", "page": 5, "owner": "백엔드"}, {"id": "API-031", "sourceId": "API-031", "kind": "external", "group": "추천 작업 및 결과", "method": "GET", "path": "/api/v1/recommendations/{job_id}/items/{item_id}", "description": "추천 행정동 상세 분석 결과 조회", "auth": "회원", "scope": "목표 계약", "page": 5, "owner": "백엔드"}, {"id": "API-032", "sourceId": "API-032", "kind": "external", "group": "추천 작업 및 결과", "method": "POST", "path": "/api/v1/recommendations/{job_id}/retry", "description": "실패한 추천 작업 재시도", "auth": "회원", "scope": "목표 계약", "page": 5, "owner": "백엔드"}, {"id": "TBD-REC-OTHER-RANKS", "sourceId": "TBD-REC-OTHER-RANKS", "kind": "external", "group": "추천 작업 및 결과", "method": "GET", "path": "/api/v1/recommendations/{job_id}/other-items", "description": "4위 이하 추천 결과 조회 [임시 ID]", "auth": "회원", "scope": "임시 ID", "page": 5, "owner": "백엔드"}, {"id": "TBD-REC-ROUTES", "sourceId": "TBD-REC-ROUTES", "kind": "external", "group": "추천 작업 및 결과", "method": "GET", "path": "/api/v1/recommendations/{job_id}/items/{item_id}/points/{point_no}/routes", "description": "대표점별 최대 3개 경로 조회 [임시 ID]", "auth": "회원", "scope": "임시 ID", "page": 5, "owner": "백엔드"}, {"id": "TBD-REC-HISTORY", "sourceId": "TBD-REC-HISTORY", "kind": "external", "group": "추천 기록 및 고정", "method": "GET", "path": "/api/v1/users/me/recommendations", "description": "최근 추천 기록 목록 [임시 ID]", "auth": "회원", "scope": "임시 ID", "page": 5, "owner": "백엔드"}, {"id": "TBD-REC-HISTORY-DETAIL", "sourceId": "TBD-REC-HISTORY-DETAIL", "kind": "external", "group": "추천 기록 및 고정", "method": "GET", "path": "/api/v1/users/me/recommendations/{job_id}", "description": "과거 추천 상세 [임시 ID]", "auth": "회원", "scope": "임시 ID", "page": 5, "owner": "백엔드"}, {"id": "TBD-REC-PIN", "sourceId": "TBD-REC-PIN", "kind": "external", "group": "추천 기록 및 고정", "method": "PUT", "path": "/api/v1/users/me/recommendations/{job_id}/pin", "description": "추천 고정 [임시 ID]", "auth": "회원", "scope": "임시 ID", "page": 5, "owner": "백엔드"}, {"id": "TBD-REC-UNPIN", "sourceId": "TBD-REC-UNPIN", "kind": "external", "group": "추천 기록 및 고정", "method": "DELETE", "path": "/api/v1/users/me/recommendations/{job_id}/pin", "description": "추천 고정 해제 [임시 ID]", "auth": "회원", "scope": "임시 ID", "page": 5, "owner": "백엔드"}, {"id": "API-101", "sourceId": "API-101", "kind": "external", "group": "지역 정보 및 지도", "method": "GET", "path": "/api/v1/regions", "description": "서울 자치구 및 행정동 계층 조회", "auth": "공개", "scope": "목표 계약", "page": 6, "owner": "백엔드"}, {"id": "API-020", "sourceId": "API-020", "kind": "external", "group": "지역 정보 및 지도", "method": "GET", "path": "/api/v1/regions/search", "description": "행정동 및 지역 검색", "auth": "공개", "scope": "목표 계약", "page": 6, "owner": "백엔드"}, {"id": "API-021", "sourceId": "API-021", "kind": "external", "group": "지역 정보 및 지도", "method": "GET", "path": "/api/v1/regions/{dong_id}/boundary", "description": "행정동 경계 공간정보 조회", "auth": "공개", "scope": "목표 계약", "page": 6, "owner": "백엔드"}, {"id": "API-022", "sourceId": "API-022", "kind": "external", "group": "지역 정보 및 지도", "method": "GET", "path": "/api/v1/locations/search", "description": "주소 및 장소 검색", "auth": "공개", "scope": "목표 계약", "page": 6, "owner": "백엔드"}, {"id": "API-024", "sourceId": "API-024", "kind": "external", "group": "지역 정보 및 지도", "method": "GET", "path": "/api/v1/regions/{dong_id}/facilities", "description": "행정동 생활 인프라 시설 조회", "auth": "공개", "scope": "목표 계약", "page": 6, "owner": "백엔드"}, {"id": "API-025", "sourceId": "API-025", "kind": "external", "group": "지역 정보 및 지도", "method": "GET", "path": "/api/v1/regions/{dong_id}/price-distribution", "description": "행정동 전월세 가격 분포 조회", "auth": "공개", "scope": "목표 계약", "page": 6, "owner": "백엔드"}, {"id": "API-104", "sourceId": "API-104", "kind": "external", "group": "지역 정보 및 지도", "method": "GET", "path": "/api/v1/regions/{dong_id}/legal-dong-prices", "description": "행정동 내 법정동별 시세 조회", "auth": "공개", "scope": "목표 계약", "page": 6, "owner": "백엔드"}, {"id": "API-038", "sourceId": "API-038", "kind": "external", "group": "경제 분석 및 비용 비교", "method": "POST", "path": "/api/v1/comparisons", "description": "추천 지역별 경제 상황 및 비용 비교", "auth": "회원", "scope": "목표 계약", "page": 6, "owner": "백엔드"}, {"id": "API-039", "sourceId": "API-039", "kind": "external", "group": "경제 시나리오 (보류)", "method": "POST", "path": "/api/v1/scenarios/preview", "description": "경제 조건 변경 시뮬레이션 미리보기 [보류]", "auth": "회원", "scope": "보류", "page": 6, "owner": "백엔드"}, {"id": "API-040", "sourceId": "API-040", "kind": "external", "group": "경제 시나리오 (보류)", "method": "POST", "path": "/api/v1/scenarios", "description": "경제 시나리오 생성 및 저장 [보류]", "auth": "회원", "scope": "보류", "page": 6, "owner": "백엔드"}, {"id": "API-041", "sourceId": "API-041", "kind": "external", "group": "경제 시나리오 (보류)", "method": "GET", "path": "/api/v1/scenarios", "description": "저장된 시나리오 목록 조회 [보류]", "auth": "회원", "scope": "보류", "page": 6, "owner": "백엔드"}, {"id": "API-042", "sourceId": "API-042", "kind": "external", "group": "경제 시나리오 (보류)", "method": "GET", "path": "/api/v1/scenarios/{scenario_id}", "description": "시나리오 상세 조회 [보류]", "auth": "회원", "scope": "보류", "page": 6, "owner": "백엔드"}, {"id": "API-043", "sourceId": "API-043", "kind": "external", "group": "경제 시나리오 (보류)", "method": "PATCH", "path": "/api/v1/scenarios/{scenario_id}", "description": "시나리오 이름 수정 [보류]", "auth": "회원", "scope": "보류", "page": 6, "owner": "백엔드"}, {"id": "API-044", "sourceId": "API-044", "kind": "external", "group": "경제 시나리오 (보류)", "method": "DELETE", "path": "/api/v1/scenarios/{scenario_id}", "description": "시나리오 삭제 [보류]", "auth": "회원", "scope": "보류", "page": 6, "owner": "백엔드"}, {"id": "API-099", "sourceId": "API-099", "kind": "external", "group": "경제 시나리오 (보류)", "method": "GET", "path": "/api/v1/scenarios/compare", "description": "저장된 시나리오 간 비교 [보류]", "auth": "회원", "scope": "보류", "page": 6, "owner": "백엔드"}, {"id": "API-053", "sourceId": "API-053", "kind": "external", "group": "업로드 및 개인정보 검증", "method": "POST", "path": "/api/v1/contracts/documents", "description": "계약서 파일 업로드 및 검사 접수", "auth": "회원", "scope": "목표 계약", "page": 7, "owner": "백엔드"}, {"id": "API-054", "sourceId": "API-054", "kind": "external", "group": "업로드 및 개인정보 검증", "method": "GET", "path": "/api/v1/contracts/documents/{document_id}/status", "description": "계약서 처리 상태 조회", "auth": "회원", "scope": "목표 계약", "page": 7, "owner": "백엔드"}, {"id": "API-055", "sourceId": "API-055", "kind": "external", "group": "업로드 및 개인정보 검증", "method": "GET", "path": "/api/v1/contracts/documents/{document_id}/pages", "description": "계약서 페이지별 OCR 결과 조회 [폐기 검토]", "auth": "회원", "scope": "폐기 검토", "page": 7, "owner": "백엔드"}, {"id": "API-056", "sourceId": "API-056", "kind": "external", "group": "업로드 및 개인정보 검증", "method": "PATCH", "path": "/api/v1/contracts/documents/{document_id}/pages/{page_no}", "description": "OCR 인식 오류 교정 [폐기 검토]", "auth": "회원", "scope": "폐기 검토", "page": 7, "owner": "백엔드"}, {"id": "API-057", "sourceId": "API-057", "kind": "external", "group": "업로드 및 개인정보 검증", "method": "POST", "path": "/api/v1/contracts/documents/{document_id}/mask", "description": "개인정보 잔존 검사 요청", "auth": "회원", "scope": "목표 계약", "page": 7, "owner": "백엔드"}, {"id": "API-058", "sourceId": "API-058", "kind": "external", "group": "업로드 및 개인정보 검증", "method": "GET", "path": "/api/v1/contracts/documents/{document_id}/mask", "description": "검사 위치·종류 조회", "auth": "회원", "scope": "목표 계약", "page": 7, "owner": "백엔드"}, {"id": "API-059", "sourceId": "API-059", "kind": "external", "group": "업로드 및 개인정보 검증", "method": "POST", "path": "/api/v1/contracts/documents/{document_id}/mask/approve", "description": "오탐 확인 및 파일 승인", "auth": "회원", "scope": "목표 계약", "page": 7, "owner": "백엔드"}, {"id": "API-060", "sourceId": "API-060", "kind": "external", "group": "업로드 및 개인정보 검증", "method": "POST", "path": "/api/v1/contracts/documents/{document_id}/extract", "description": "계약서 주요 필드 및 특약 추출", "auth": "회원", "scope": "목표 계약", "page": 7, "owner": "백엔드"}, {"id": "API-061", "sourceId": "API-061", "kind": "external", "group": "업로드 및 개인정보 검증", "method": "GET", "path": "/api/v1/contracts/documents/{document_id}/fields", "description": "추출된 계약서 필드 조회", "auth": "회원", "scope": "목표 계약", "page": 7, "owner": "백엔드"}, {"id": "API-062", "sourceId": "API-062", "kind": "external", "group": "업로드 및 개인정보 검증", "method": "PUT", "path": "/api/v1/contracts/documents/{document_id}/fields", "description": "추출 필드 수정 및 최종 확인", "auth": "회원", "scope": "목표 계약", "page": 7, "owner": "백엔드"}, {"id": "API-075", "sourceId": "API-075", "kind": "external", "group": "업로드 및 개인정보 검증", "method": "DELETE", "path": "/api/v1/contracts/documents/{document_id}", "description": "계약서 문서 및 관련 데이터 삭제", "auth": "회원", "scope": "목표 계약", "page": 7, "owner": "백엔드"}, {"id": "API-063", "sourceId": "API-063", "kind": "external", "group": "계약 분석 및 등록", "method": "POST", "path": "/api/v1/contracts/{contract_id}/clause-analysis", "description": "등록 계약 특약 설명 분석", "auth": "회원", "scope": "목표 계약", "page": 7, "owner": "백엔드"}, {"id": "API-064", "sourceId": "API-064", "kind": "external", "group": "계약 분석 및 등록", "method": "GET", "path": "/api/v1/contracts/{contract_id}/clause-analysis", "description": "특약 분석 결과 조회", "auth": "회원", "scope": "목표 계약", "page": 7, "owner": "백엔드"}, {"id": "API-065", "sourceId": "API-065", "kind": "external", "group": "계약 분석 및 등록", "method": "GET", "path": "/api/v1/contracts/{contract_id}/standard-comparison", "description": "표준 임대차계약서 비교", "auth": "회원", "scope": "목표 계약", "page": 7, "owner": "백엔드"}, {"id": "API-071", "sourceId": "API-071", "kind": "external", "group": "계약 분석 및 등록", "method": "POST", "path": "/api/v1/contracts", "description": "임대차 계약 정보 등록", "auth": "회원", "scope": "목표 계약", "page": 7, "owner": "백엔드"}, {"id": "API-072", "sourceId": "API-072", "kind": "external", "group": "계약 분석 및 등록", "method": "GET", "path": "/api/v1/contracts", "description": "등록된 계약 목록 조회", "auth": "회원", "scope": "목표 계약", "page": 7, "owner": "백엔드"}, {"id": "API-073", "sourceId": "API-073", "kind": "external", "group": "계약 분석 및 등록", "method": "PATCH", "path": "/api/v1/contracts/{contract_id}", "description": "계약 정보 수정", "auth": "회원", "scope": "목표 계약", "page": 7, "owner": "백엔드"}, {"id": "API-074", "sourceId": "API-074", "kind": "external", "group": "계약 분석 및 등록", "method": "DELETE", "path": "/api/v1/contracts/{contract_id}", "description": "등록된 계약 삭제", "auth": "회원", "scope": "목표 계약", "page": 7, "owner": "백엔드"}, {"id": "TBD-DOC-ANALYZE", "sourceId": "TBD-DOC-ANALYZE", "kind": "external", "group": "계약 분석 및 등록", "method": "POST", "path": "/api/v1/contracts/documents/{document_id}/clause-analysis", "description": "등록 전 문서 기반 특약 분석 [임시ID]", "auth": "회원", "scope": "임시 ID", "page": 7, "owner": "백엔드"}, {"id": "TBD-DOC-ANALYSIS-GET", "sourceId": "TBD-DOC-ANALYSIS-GET", "kind": "external", "group": "계약 분석 및 등록", "method": "GET", "path": "/api/v1/contracts/documents/{document_id}/clause-analysis", "description": "문서 기반 특약 결과 조회 [임시ID]", "auth": "회원", "scope": "임시 ID", "page": 7, "owner": "백엔드"}, {"id": "API-103", "sourceId": "API-103", "kind": "external", "group": "법률 RAG", "method": "POST", "path": "/api/v1/guest/legal/ask", "description": "비회원 법률 질의응답", "auth": "공개", "scope": "목표 계약", "page": 8, "owner": "백엔드"}, {"id": "API-033", "sourceId": "API-033", "kind": "external", "group": "청년 주거정책", "method": "GET", "path": "/api/v1/policies", "description": "청년 주거정책 목록 조회", "auth": "공개", "scope": "목표 계약", "page": 8, "owner": "백엔드"}, {"id": "API-034", "sourceId": "API-034", "kind": "external", "group": "청년 주거정책", "method": "GET", "path": "/api/v1/policies/{policy_id}", "description": "정책 상세 및 자격 정보 조회", "auth": "회원", "scope": "목표 계약", "page": 8, "owner": "백엔드"}, {"id": "API-035", "sourceId": "API-035", "kind": "external", "group": "청년 주거정책", "method": "PUT", "path": "/api/v1/policies/{policy_id}/bookmark", "description": "관심 정책 저장", "auth": "회원", "scope": "목표 계약", "page": 8, "owner": "백엔드"}, {"id": "API-036", "sourceId": "API-036", "kind": "external", "group": "청년 주거정책", "method": "DELETE", "path": "/api/v1/policies/{policy_id}/bookmark", "description": "관심 정책 저장 해제", "auth": "회원", "scope": "목표 계약", "page": 8, "owner": "백엔드"}, {"id": "API-037", "sourceId": "API-037", "kind": "external", "group": "청년 주거정책", "method": "GET", "path": "/api/v1/users/me/policy-bookmarks", "description": "저장된 관심 정책 목록 조회", "auth": "회원", "scope": "목표 계약", "page": 8, "owner": "백엔드"}, {"id": "API-110", "sourceId": "API-110", "kind": "external", "group": "청년 주거정책", "method": "POST", "path": "/api/v1/policies/{policy_id}/document-draft", "description": "정책 신청 서류 및 작성 항목 안내", "auth": "회원", "scope": "목표 계약", "page": 8, "owner": "백엔드"}, {"id": "API-111", "sourceId": "API-111", "kind": "external", "group": "청년 주거정책", "method": "GET", "path": "/api/v1/users/me/policy-profile", "description": "저장된 정책 추가 정보 조회", "auth": "회원", "scope": "목표 계약", "page": 8, "owner": "백엔드"}, {"id": "API-112", "sourceId": "API-112", "kind": "external", "group": "청년 주거정책", "method": "PUT", "path": "/api/v1/users/me/policy-profile", "description": "정책 추가 정보 저장 및 수정", "auth": "회원", "scope": "목표 계약", "page": 8, "owner": "백엔드"}, {"id": "API-113", "sourceId": "API-113", "kind": "external", "group": "청년 주거정책", "method": "DELETE", "path": "/api/v1/users/me/policy-profile", "description": "정책 추가 정보 삭제 및 동의 철회", "auth": "회원", "scope": "목표 계약", "page": 8, "owner": "백엔드"}, {"id": "API-114", "sourceId": "API-114", "kind": "external", "group": "청년 주거정책", "method": "POST", "path": "/api/v1/policies/{policy_id}/eligibility-check", "description": "저장하지 않고 정책 조건 비교", "auth": "회원", "scope": "목표 계약", "page": 8, "owner": "백엔드"}, {"id": "API-076", "sourceId": "API-076", "kind": "external", "group": "부동산 방문 점검", "method": "GET", "path": "/api/v1/visits/templates", "description": "기본 방문 점검표 조회", "auth": "공개", "scope": "목표 계약", "page": 8, "owner": "백엔드"}, {"id": "API-077", "sourceId": "API-077", "kind": "external", "group": "부동산 방문 점검", "method": "POST", "path": "/api/v1/visits", "description": "방문 체크리스트 생성 및 추천 지역 연결", "auth": "회원", "scope": "목표 계약", "page": 8, "owner": "백엔드"}, {"id": "API-078", "sourceId": "API-078", "kind": "external", "group": "부동산 방문 점검", "method": "GET", "path": "/api/v1/visits", "description": "방문 체크리스트 목록 조회", "auth": "회원", "scope": "목표 계약", "page": 8, "owner": "백엔드"}, {"id": "API-079", "sourceId": "API-079", "kind": "external", "group": "부동산 방문 점검", "method": "GET", "path": "/api/v1/visits/{visit_id}", "description": "방문 체크리스트 상세 조회", "auth": "회원", "scope": "목표 계약", "page": 8, "owner": "백엔드"}, {"id": "API-080", "sourceId": "API-080", "kind": "external", "group": "부동산 방문 점검", "method": "PATCH", "path": "/api/v1/visits/{visit_id}/checks/{check_id}", "description": "점검 항목 상태 및 내용 수정", "auth": "회원", "scope": "목표 계약", "page": 8, "owner": "백엔드"}, {"id": "API-081", "sourceId": "API-081", "kind": "external", "group": "부동산 방문 점검", "method": "PATCH", "path": "/api/v1/visits/{visit_id}", "description": "방문 정보 수정", "auth": "회원", "scope": "목표 계약", "page": 8, "owner": "백엔드"}, {"id": "API-082", "sourceId": "API-082", "kind": "external", "group": "부동산 방문 점검", "method": "GET", "path": "/api/v1/visits/{visit_id}/summary", "description": "방문 점검 결과 요약 조회", "auth": "회원", "scope": "목표 계약", "page": 8, "owner": "백엔드"}, {"id": "API-083", "sourceId": "API-083", "kind": "external", "group": "부동산 방문 점검", "method": "DELETE", "path": "/api/v1/visits/{visit_id}", "description": "방문 체크리스트 삭제", "auth": "회원", "scope": "목표 계약", "page": 8, "owner": "백엔드"}, {"id": "API-084", "sourceId": "API-084", "kind": "external", "group": "알림 및 일정 관리", "method": "GET", "path": "/api/v1/notifications", "description": "알림 목록 조회", "auth": "회원", "scope": "목표 계약", "page": 9, "owner": "백엔드"}, {"id": "API-085", "sourceId": "API-085", "kind": "external", "group": "알림 및 일정 관리", "method": "PATCH", "path": "/api/v1/notifications/{notification_id}/read", "description": "개별 알림 읽음 처리", "auth": "회원", "scope": "목표 계약", "page": 9, "owner": "백엔드"}, {"id": "API-086", "sourceId": "API-086", "kind": "external", "group": "알림 및 일정 관리", "method": "POST", "path": "/api/v1/notifications/read-all", "description": "전체 알림 읽음 처리", "auth": "회원", "scope": "목표 계약", "page": 9, "owner": "백엔드"}, {"id": "TBD-NOTI-READ-BATCH", "sourceId": "TBD-NOTI-READ-BATCH", "kind": "external", "group": "알림 및 일정 관리", "method": "POST", "path": "/api/v1/notifications/read-batch", "description": "선택 알림 일괄 읽음 [임시 ID]", "auth": "회원", "scope": "임시 ID", "page": 9, "owner": "백엔드"}, {"id": "API-087", "sourceId": "API-087", "kind": "external", "group": "알림 및 일정 관리", "method": "GET", "path": "/api/v1/notification-rules", "description": "사용자 알림 규칙 목록 조회", "auth": "회원", "scope": "목표 계약", "page": 9, "owner": "백엔드"}, {"id": "API-088", "sourceId": "API-088", "kind": "external", "group": "알림 및 일정 관리", "method": "POST", "path": "/api/v1/notification-rules", "description": "알림 규칙 생성", "auth": "회원", "scope": "목표 계약", "page": 9, "owner": "백엔드"}, {"id": "API-089", "sourceId": "API-089", "kind": "external", "group": "알림 및 일정 관리", "method": "PATCH", "path": "/api/v1/notification-rules/{rule_id}", "description": "알림 규칙 수정", "auth": "회원", "scope": "목표 계약", "page": 9, "owner": "백엔드"}, {"id": "API-090", "sourceId": "API-090", "kind": "external", "group": "알림 및 일정 관리", "method": "DELETE", "path": "/api/v1/notification-rules/{rule_id}", "description": "알림 규칙 삭제", "auth": "회원", "scope": "목표 계약", "page": 9, "owner": "백엔드"}, {"id": "API-096", "sourceId": "API-096", "kind": "external", "group": "알림 및 일정 관리", "method": "POST", "path": "/api/v1/notification-rules/price-watch", "description": "지역 시세 변동 알림 등록", "auth": "회원", "scope": "목표 계약", "page": 9, "owner": "백엔드"}, {"id": "API-097", "sourceId": "API-097", "kind": "external", "group": "알림 및 일정 관리", "method": "POST", "path": "/api/v1/notification-rules/policy-deadline", "description": "주거정책 신청 마감 알림 등록", "auth": "회원", "scope": "목표 계약", "page": 9, "owner": "백엔드"}, {"id": "API-116", "sourceId": "API-116", "kind": "external", "group": "알림 및 일정 관리", "method": "POST", "path": "/api/v1/users/me/devices", "description": "앱 알림 수신 기기 등록", "auth": "회원", "scope": "목표 계약", "page": 9, "owner": "백엔드"}, {"id": "API-117", "sourceId": "API-117", "kind": "external", "group": "알림 및 일정 관리", "method": "DELETE", "path": "/api/v1/users/me/devices/{device_id}", "description": "앱 알림 수신 기기 해제", "auth": "회원", "scope": "목표 계약", "page": 9, "owner": "백엔드"}, {"id": "TBD-RENT-PAYMENT", "sourceId": "TBD-RENT-PAYMENT", "kind": "external", "group": "알림 및 일정 관리", "method": "PATCH", "path": "/api/v1/notifications/{notification_id}/payment", "description": "월세 납입 확인·취소 [임시 ID]", "auth": "회원", "scope": "임시 ID", "page": 9, "owner": "백엔드"}, {"id": "API-045", "sourceId": "API-045", "kind": "external", "group": "보고서", "method": "POST", "path": "/api/v1/reports", "description": "사용자 맞춤 보고서 생성 요청", "auth": "회원", "scope": "목표 계약", "page": 9, "owner": "백엔드"}, {"id": "API-046", "sourceId": "API-046", "kind": "external", "group": "보고서", "method": "GET", "path": "/api/v1/reports/{report_id}/status", "description": "보고서 생성 상태 조회", "auth": "회원", "scope": "목표 계약", "page": 9, "owner": "백엔드"}, {"id": "API-047", "sourceId": "API-047", "kind": "external", "group": "보고서", "method": "GET", "path": "/api/v1/reports", "description": "저장된 보고서 목록 조회", "auth": "회원", "scope": "목표 계약", "page": 9, "owner": "백엔드"}, {"id": "API-048", "sourceId": "API-048", "kind": "external", "group": "보고서", "method": "GET", "path": "/api/v1/reports/{report_id}", "description": "보고서 상세 조회", "auth": "회원", "scope": "목표 계약", "page": 9, "owner": "백엔드"}, {"id": "API-049", "sourceId": "API-049", "kind": "external", "group": "보고서", "method": "POST", "path": "/api/v1/reports/{report_id}/versions", "description": "변경 조건 기반 보고서 버전 생성", "auth": "회원", "scope": "목표 계약", "page": 9, "owner": "백엔드"}, {"id": "API-050", "sourceId": "API-050", "kind": "external", "group": "보고서", "method": "GET", "path": "/api/v1/reports/{report_id}/versions/compare", "description": "동일 보고서 내 버전 비교", "auth": "회원", "scope": "목표 계약", "page": 9, "owner": "백엔드"}, {"id": "API-051", "sourceId": "API-051", "kind": "external", "group": "보고서", "method": "POST", "path": "/api/v1/reports/{report_id}/pdf", "description": "보고서 PDF 생성 요청", "auth": "회원", "scope": "목표 계약", "page": 9, "owner": "백엔드"}, {"id": "API-052", "sourceId": "API-052", "kind": "external", "group": "보고서", "method": "GET", "path": "/api/v1/reports/{report_id}/pdf", "description": "생성된 PDF 조회 및 다운로드", "auth": "회원", "scope": "목표 계약", "page": 9, "owner": "백엔드"}, {"id": "API-100", "sourceId": "API-100", "kind": "external", "group": "보고서", "method": "GET", "path": "/api/v1/reports/compare", "description": "서로 다른 보고서 간 비교", "auth": "회원", "scope": "목표 계약", "page": 9, "owner": "백엔드"}, {"id": "API-102", "sourceId": "API-102", "kind": "external", "group": "비회원 서비스", "method": "POST", "path": "/api/v1/guest/designs/calculate", "description": "비회원 독립생활 설계 계산", "auth": "공개", "scope": "목표 계약", "page": 10, "owner": "백엔드"}, {"id": "GUEST-001", "sourceId": "GUEST-001", "kind": "external", "group": "비회원 서비스", "method": "POST", "path": "/api/v1/guest/recommendations", "description": "비회원 맞춤 주거지역 추천 요청", "auth": "공개", "scope": "목표 계약", "page": 10, "owner": "백엔드"}, {"id": "TBD-GUEST-CHAT", "sourceId": "TBD-GUEST-CHAT", "kind": "external", "group": "비회원 서비스", "method": "POST", "path": "/api/v1/guest/chats/messages", "description": "비회원 챗봇 메시지 [임시 ID]", "auth": "공개", "scope": "임시 ID", "page": 10, "owner": "백엔드"}, {"id": "TBD-GUEST-LIFESTYLE", "sourceId": "TBD-GUEST-LIFESTYLE", "kind": "external", "group": "비회원 서비스", "method": "POST", "path": "/api/v1/guest/lifestyle/analyze", "description": "비회원 생활유형 분석 [임시 ID]", "auth": "공개", "scope": "임시 ID", "page": 10, "owner": "백엔드"}, {"id": "TBD-GUEST-BUDGET-COMPARE", "sourceId": "TBD-GUEST-BUDGET-COMPARE", "kind": "external", "group": "비회원 서비스", "method": "POST", "path": "/api/v1/guest/budget/compare", "description": "비회원 시장 월세 비교 [임시 ID]", "auth": "공개", "scope": "임시 ID", "page": 10, "owner": "백엔드"}, {"id": "API-107", "sourceId": "API-107", "kind": "external", "group": "마이페이지 전용 항목", "method": "GET", "path": "/api/v1/home-review", "description": "월간 주거생활 점검 (보류) [보류]", "auth": "회원", "scope": "보류", "page": 10, "owner": "백엔드"}, {"id": "API-091", "sourceId": "API-091", "kind": "external", "group": "운영 및 데이터 파이프라인", "method": "GET", "path": "/api/v1/health/live", "description": "애플리케이션 생존 상태 확인", "auth": "공개", "scope": "목표 계약", "page": 10, "owner": "백엔드"}, {"id": "API-092", "sourceId": "API-092", "kind": "external", "group": "운영 및 데이터 파이프라인", "method": "GET", "path": "/api/v1/health/ready", "description": "애플리케이션 서비스 준비 상태 확인", "auth": "공개", "scope": "목표 계약", "page": 10, "owner": "백엔드"}, {"id": "API-093", "sourceId": "API-093", "kind": "external", "group": "운영 및 데이터 파이프라인", "method": "GET", "path": "/api/v1/admin/data-runs", "description": "데이터 파이프라인 실행 이력 조회", "auth": "운영자", "scope": "목표 계약", "page": 10, "owner": "백엔드"}, {"id": "API-094", "sourceId": "API-094", "kind": "external", "group": "운영 및 데이터 파이프라인", "method": "POST", "path": "/api/v1/admin/data-runs", "description": "데이터 파이프라인 실행 요청", "auth": "운영자", "scope": "목표 계약", "page": 10, "owner": "백엔드"}, {"id": "API-095", "sourceId": "API-095", "kind": "external", "group": "운영 및 데이터 파이프라인", "method": "POST", "path": "/api/v1/admin/data-runs/{run_id}/retry", "description": "실패한 데이터 파이프라인 재실행", "auth": "운영자", "scope": "목표 계약", "page": 10, "owner": "백엔드"}, {"id": "API-098", "sourceId": "API-098", "kind": "external", "group": "운영 및 데이터 파이프라인", "method": "GET", "path": "/api/v1/jobs/{job_id}", "description": "공통 비동기 작업 상태 조회", "auth": "회원", "scope": "목표 계약", "page": 10, "owner": "백엔드"}, {"id": "M-001", "sourceId": "M-001", "kind": "internal", "group": "모델 서버", "method": "POST", "path": "/internal/v1/chats/recommend", "description": "추천 대화", "auth": "서비스 간 인증", "scope": "내부 제안", "page": 11, "owner": "AI 모델"}, {"id": "M-002", "sourceId": "M-002", "kind": "internal", "group": "모델 서버", "method": "POST", "path": "/internal/v1/chats/assist", "description": "도우미 대화", "auth": "서비스 간 인증", "scope": "내부 제안", "page": 11, "owner": "AI 모델"}, {"id": "M-003", "sourceId": "M-003", "kind": "internal", "group": "모델 서버", "method": "POST", "path": "/internal/v1/budget/calculate", "description": "경제성 계산", "auth": "서비스 간 인증", "scope": "내부 제안", "page": 11, "owner": "AI 모델"}, {"id": "M-004", "sourceId": "M-004", "kind": "internal", "group": "모델 서버", "method": "POST", "path": "/internal/v1/budget/compare", "description": "시장 비교", "auth": "서비스 간 인증", "scope": "내부 제안", "page": 11, "owner": "AI 모델"}, {"id": "M-005", "sourceId": "M-005", "kind": "internal", "group": "모델 서버", "method": "POST", "path": "/internal/v1/lifestyle/analyze", "description": "생활유형·비중 제안", "auth": "서비스 간 인증", "scope": "내부 제안", "page": 11, "owner": "AI 모델"}, {"id": "M-006", "sourceId": "M-006", "kind": "internal", "group": "모델 서버", "method": "POST", "path": "/internal/v1/weights/validate", "description": "확정 비중 검증", "auth": "서비스 간 인증", "scope": "내부 제안", "page": 11, "owner": "AI 모델"}, {"id": "M-007", "sourceId": "M-007", "kind": "internal", "group": "모델 서버", "method": "POST", "path": "/internal/v1/recommendations/evaluate", "description": "지역 추천 연산", "auth": "서비스 간 인증", "scope": "내부 제안", "page": 11, "owner": "AI 모델"}, {"id": "M-008", "sourceId": "M-008", "kind": "internal", "group": "모델 서버", "method": "POST", "path": "/internal/v1/recommendations/routes", "description": "대표점 경로 조회", "auth": "서비스 간 인증", "scope": "내부 제안", "page": 11, "owner": "AI 모델"}, {"id": "M-009", "sourceId": "M-009", "kind": "internal", "group": "모델 서버", "method": "POST", "path": "/internal/v1/contracts/verify", "description": "개인정보 잔존 검사", "auth": "서비스 간 인증", "scope": "내부 제안", "page": 11, "owner": "AI 모델"}, {"id": "M-010", "sourceId": "M-010", "kind": "internal", "group": "모델 서버", "method": "POST", "path": "/internal/v1/contracts/extract", "description": "승인 계약서 필드 추출", "auth": "서비스 간 인증", "scope": "내부 제안", "page": 11, "owner": "AI 모델"}, {"id": "M-011", "sourceId": "M-011", "kind": "internal", "group": "모델 서버", "method": "POST", "path": "/internal/v1/contracts/review", "description": "확정 비식별 필드 검토", "auth": "서비스 간 인증", "scope": "내부 제안", "page": 11, "owner": "AI 모델"}, {"id": "M-012", "sourceId": "M-012", "kind": "internal", "group": "모델 서버", "method": "POST", "path": "/internal/v1/policies/search", "description": "청년 정책 검색", "auth": "서비스 간 인증", "scope": "내부 제안", "page": 11, "owner": "AI 모델"}, {"id": "M-013", "sourceId": "M-013", "kind": "internal", "group": "모델 서버", "method": "POST", "path": "/internal/v1/policies/eligibility", "description": "정책 자격 판정", "auth": "서비스 간 인증", "scope": "내부 제안", "page": 11, "owner": "AI 모델"}, {"id": "M-014", "sourceId": "M-014", "kind": "internal", "group": "모델 서버", "method": "POST", "path": "/internal/v1/policies/guide", "description": "서류 및 작성 항목 안내", "auth": "서비스 간 인증", "scope": "내부 제안", "page": 11, "owner": "AI 모델"}, {"id": "M-015", "sourceId": "M-015", "kind": "internal", "group": "모델 서버", "method": "POST", "path": "/internal/v1/legal/answer", "description": "근거 기반 법률 답변", "auth": "서비스 간 인증", "scope": "내부 제안", "page": 11, "owner": "AI 모델"}, {"id": "M-016", "sourceId": "M-016", "kind": "internal", "group": "모델 서버", "method": "POST", "path": "/internal/v1/reports/compose", "description": "구조화 보고서", "auth": "서비스 간 인증", "scope": "내부 제안", "page": 11, "owner": "AI 모델"}, {"id": "MODEL-HEALTH-LIVE", "sourceId": "—", "kind": "internal", "group": "모델 서버", "method": "GET", "path": "/internal/v1/health/live", "description": "live 상태", "auth": "서비스 간 인증", "scope": "내부 제안", "page": 11, "owner": "AI 모델"}, {"id": "MODEL-HEALTH-READY", "sourceId": "—", "kind": "internal", "group": "모델 서버", "method": "GET", "path": "/internal/v1/health/ready", "description": "ready 상태", "auth": "서비스 간 인증", "scope": "내부 제안", "page": 11, "owner": "AI 모델"}]
+</script>
+<script type="application/json" id="backend-detail-data">
+{
+  "repo": "https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN36-FINAL-2TEAM",
+  "commit": "13d8634119d1e69c52818edeb347ce202281472f",
+  "branch": "dev",
+  "date": "2026-12-29",
+  "owner": "안효원",
+  "apis": [
+    {
+      "id": "API-008",
+      "method": "POST",
+      "path": "/api/v1/designs",
+      "feature": "독립생활 설계 생성",
+      "kind": "개선",
+      "detail": "미확정 주거 조건을 포함한 초안 생성",
+      "group": "design",
+      "issues": [
+        160
+      ],
+      "owner": "안효원",
+      "primary": [
+        "backend/app/modules/designs/router.py",
+        "backend/app/modules/designs/schemas.py",
+        "backend/app/modules/designs/service.py"
+      ]
+    },
+    {
+      "id": "API-011",
+      "method": "PATCH",
+      "path": "/api/v1/designs/{design_id}",
+      "feature": "자산 및 소득 수정",
+      "kind": "개선",
+      "detail": "경제 정보 검증 및 미입력과 0원 구분",
+      "group": "design",
+      "issues": [
+        160
+      ],
+      "owner": "안효원",
+      "primary": [
+        "backend/app/modules/designs/router.py",
+        "backend/app/modules/designs/schemas.py",
+        "backend/app/modules/designs/service.py"
+      ]
+    },
+    {
+      "id": "API-012",
+      "method": "PUT",
+      "path": "/api/v1/designs/{design_id}/expenses",
+      "feature": "지출 정보 저장",
+      "kind": "개선",
+      "detail": "월 생활비 합계 직접 입력 및 세부 지출 지원",
+      "group": "design",
+      "issues": [
+        160
+      ],
+      "owner": "안효원",
+      "primary": [
+        "backend/app/modules/designs/router.py",
+        "backend/app/modules/designs/schemas.py",
+        "backend/app/modules/designs/service.py",
+        "backend/app/modules/designs/expenses.py"
+      ]
+    },
+    {
+      "id": "API-013",
+      "method": "PUT",
+      "path": "/api/v1/designs/{design_id}/location",
+      "feature": "희망 지역 및 통근 조건",
+      "kind": "개선·연동",
+      "detail": "희망 지역, 목적지 좌표, 최대 통근시간 관리",
+      "group": "design",
+      "issues": [
+        160
+      ],
+      "owner": "안효원",
+      "primary": [
+        "backend/app/modules/designs/router.py",
+        "backend/app/modules/designs/schemas.py",
+        "backend/app/modules/designs/service.py"
+      ]
+    },
+    {
+      "id": "API-014",
+      "method": "PUT",
+      "path": "/api/v1/designs/{design_id}/housing-conditions",
+      "feature": "희망 주거 조건",
+      "kind": "개선",
+      "detail": "주택 유형, 면적, 보증금 및 월세 조건 관리",
+      "group": "design",
+      "issues": [
+        160
+      ],
+      "owner": "안효원",
+      "primary": [
+        "backend/app/modules/designs/router.py",
+        "backend/app/modules/designs/schemas.py",
+        "backend/app/modules/designs/service.py"
+      ]
+    },
+    {
+      "id": "API-017",
+      "method": "POST",
+      "path": "/api/v1/designs/{design_id}/calculate",
+      "feature": "독립생활 비용 계산",
+      "kind": "개선",
+      "detail": "LIMITS 가용 예산 상한 및 최종 비용 계산, 모델 연동",
+      "group": "design",
+      "issues": [
+        160,
+        162
+      ],
+      "owner": "안효원",
+      "primary": [
+        "backend/app/modules/designs/router.py",
+        "backend/app/modules/designs/service.py",
+        "backend/app/modules/designs/calculations.py",
+        "backend/app/modules/designs/budget_limits.py",
+        "backend/app/modules/designs/budget_limit_provider.py",
+        "backend/app/modules/designs/budget_limit_schemas.py",
+        "backend/app/integrations/budget_model.py"
+      ]
+    },
+    {
+      "id": "API-018",
+      "method": "POST",
+      "path": "/api/v1/designs/{design_id}/revisions",
+      "feature": "독립생활 설계 확정",
+      "kind": "개선",
+      "detail": "계산 ID 및 설계 버전 검증",
+      "group": "design",
+      "issues": [
+        160
+      ],
+      "owner": "안효원",
+      "primary": [
+        "backend/app/modules/designs/router.py",
+        "backend/app/modules/designs/service.py",
+        "backend/app/modules/designs/revision_validation.py"
+      ]
+    },
+    {
+      "id": "TBD-MEMBER-BUDGET-COMPARE",
+      "method": "POST",
+      "path": "/api/v1/designs/{design_id}/budget/compare",
+      "feature": "가용 예산 및 시장 시세 비교",
+      "kind": "신규",
+      "detail": "거래 단위 월세 중앙값 Q2 산출 및 SHORT/SUFFICIENT 판정",
+      "group": "market",
+      "issues": [
+        161
+      ],
+      "owner": "안효원",
+      "primary": [
+        "backend/app/modules/market_comparison/router.py",
+        "backend/app/modules/market_comparison/service.py",
+        "backend/app/modules/market_comparison/trade_repository.py",
+        "backend/app/modules/market_comparison/statistics.py",
+        "backend/app/modules/market_comparison/scope.py"
+      ]
+    },
+    {
+      "id": "API-066",
+      "method": "POST",
+      "path": "/api/v1/chats",
+      "feature": "추천 챗봇 세션 생성",
+      "kind": "개선·연동",
+      "detail": "회원별 추천 대화 세션 관리",
+      "group": "chat",
+      "issues": [
+        162
+      ],
+      "owner": "안효원",
+      "primary": [
+        "backend/app/modules/chats/router.py",
+        "backend/app/modules/chats/service.py",
+        "backend/app/modules/chats/schemas.py",
+        "backend/app/modules/chats/repository.py"
+      ]
+    },
+    {
+      "id": "API-068",
+      "method": "POST",
+      "path": "/api/v1/chats/{chat_id}/messages",
+      "feature": "챗봇 메시지 전송",
+      "kind": "개선",
+      "detail": "AI 모델 호출, 자연어 조건 수집, 대화 단계 관리",
+      "group": "chat",
+      "issues": [
+        162
+      ],
+      "owner": "안효원",
+      "primary": [
+        "backend/app/modules/chats/router.py",
+        "backend/app/modules/chats/service.py",
+        "backend/app/modules/chats/model_request.py",
+        "backend/app/modules/chats/dialogue_state.py",
+        "backend/app/integrations/recommendation_model.py",
+        "backend/app/modules/chats/budget_evidence.py",
+        "backend/app/modules/chats/market_evidence.py"
+      ]
+    },
+    {
+      "id": "API-108",
+      "method": "GET",
+      "path": "/api/v1/chats/{chat_id}/context",
+      "feature": "대화 컨텍스트 조회",
+      "kind": "개선·연동",
+      "detail": "수집된 조건 및 확인 상태 조회",
+      "group": "chat",
+      "issues": [
+        162
+      ],
+      "owner": "안효원",
+      "primary": [
+        "backend/app/modules/chats/router.py",
+        "backend/app/modules/chats/context.py",
+        "backend/app/modules/chats/repository.py"
+      ]
+    },
+    {
+      "id": "API-109",
+      "method": "PATCH",
+      "path": "/api/v1/chats/{chat_id}/context",
+      "feature": "대화 컨텍스트 수정",
+      "kind": "개선",
+      "detail": "사용자 조건 확인, 수정, 삭제 및 버전 검증",
+      "group": "chat",
+      "issues": [
+        162
+      ],
+      "owner": "안효원",
+      "primary": [
+        "backend/app/modules/chats/router.py",
+        "backend/app/modules/chats/context.py",
+        "backend/app/modules/chats/service.py",
+        "backend/app/modules/chats/schemas.py"
+      ]
+    },
+    {
+      "id": "API-105",
+      "method": "POST",
+      "path": "/api/v1/designs/{design_id}/lifestyle/questions",
+      "feature": "생활 유형 질문 생성",
+      "kind": "개선",
+      "detail": "설계 확정 이전 질문 생성 지원",
+      "group": "lifestyle",
+      "issues": [
+        163
+      ],
+      "owner": "안효원",
+      "primary": [
+        "backend/app/modules/designs/router.py",
+        "backend/app/modules/designs/lifestyle.py",
+        "backend/app/modules/designs/lifestyle_schemas.py"
+      ]
+    },
+    {
+      "id": "API-106",
+      "method": "POST",
+      "path": "/api/v1/designs/{design_id}/lifestyle/analyze",
+      "feature": "생활 유형 분석",
+      "kind": "개선",
+      "detail": "대화 기반 생활 유형 분석 및 AI 가중치 제안",
+      "group": "lifestyle",
+      "issues": [
+        163
+      ],
+      "owner": "안효원",
+      "primary": [
+        "backend/app/modules/designs/router.py",
+        "backend/app/modules/designs/lifestyle.py",
+        "backend/app/modules/designs/lifestyle_chat.py",
+        "backend/app/modules/designs/lifestyle_evidence.py",
+        "backend/app/integrations/lifestyle_model.py"
+      ]
+    },
+    {
+      "id": "API-027",
+      "method": "PUT",
+      "path": "/api/v1/designs/{design_id}/weights",
+      "feature": "추천 가중치 설정",
+      "kind": "개선",
+      "detail": "가중치 정규화 및 사용자 확정값 저장",
+      "group": "lifestyle",
+      "issues": [
+        163
+      ],
+      "owner": "안효원",
+      "primary": [
+        "backend/app/modules/designs/router.py",
+        "backend/app/modules/designs/lifestyle.py",
+        "backend/app/modules/designs/lifestyle_schemas.py",
+        "backend/app/modules/designs/models.py"
+      ]
+    },
+    {
+      "id": "TBD-WEIGHTS-LAST",
+      "method": "GET",
+      "path": "/api/v1/users/me/weights/latest",
+      "feature": "최근 가중치 조회",
+      "kind": "신규",
+      "detail": "기존 확정 가중치 조회 및 재사용",
+      "group": "lifestyle",
+      "issues": [
+        163
+      ],
+      "owner": "안효원",
+      "primary": [
+        "backend/app/modules/account/profile_router.py",
+        "backend/app/modules/designs/weight_history.py",
+        "backend/app/modules/designs/models.py",
+        "database/migrations/versions/0015_weights_created_at.py"
+      ]
+    },
+    {
+      "id": "API-026",
+      "method": "POST",
+      "path": "/api/v1/recommendations/candidates",
+      "feature": "추천 후보 지역 조회",
+      "kind": "개선",
+      "detail": "서울 행정동 마스터 기반 후보 조회",
+      "group": "recommend",
+      "issues": [
+        164
+      ],
+      "owner": "안효원",
+      "primary": [
+        "backend/app/modules/recommendations/router.py",
+        "backend/app/modules/recommendations/service.py",
+        "backend/app/modules/recommendations/local_housing_provider.py"
+      ]
+    },
+    {
+      "id": "API-028",
+      "method": "POST",
+      "path": "/api/v1/recommendations",
+      "feature": "주거지역 추천 요청",
+      "kind": "개선",
+      "detail": "실제 거래 데이터 기반 비동기 추천 Job 접수",
+      "group": "recommend",
+      "issues": [
+        164
+      ],
+      "owner": "안효원",
+      "primary": [
+        "backend/app/modules/recommendations/router.py",
+        "backend/app/modules/recommendations/service.py",
+        "backend/app/modules/recommendations/job_snapshot.py",
+        "backend/app/modules/recommendations/data_executor.py",
+        "backend/app/modules/recommendations/runtime.py"
+      ]
+    },
+    {
+      "id": "API-029",
+      "method": "GET",
+      "path": "/api/v1/recommendations/{job_id}",
+      "feature": "추천 작업 상태 조회",
+      "kind": "개선·연동",
+      "detail": "Job 상태, 진행률 및 오류 코드 조회",
+      "group": "recommend",
+      "issues": [
+        164
+      ],
+      "owner": "안효원",
+      "primary": [
+        "backend/app/modules/recommendations/router.py",
+        "backend/app/modules/recommendations/service.py",
+        "backend/app/modules/recommendations/repository.py"
+      ]
+    },
+    {
+      "id": "API-030",
+      "method": "GET",
+      "path": "/api/v1/recommendations/{job_id}/items",
+      "feature": "추천 목록 조회",
+      "kind": "개선·연동",
+      "detail": "종합 점수 기반 행정동 순위 조회",
+      "group": "recommend",
+      "issues": [
+        164
+      ],
+      "owner": "안효원",
+      "primary": [
+        "backend/app/modules/recommendations/router.py",
+        "backend/app/modules/recommendations/service.py",
+        "backend/app/modules/recommendations/result_builder.py",
+        "backend/app/modules/recommendations/scoring.py"
+      ]
+    },
+    {
+      "id": "API-031",
+      "method": "GET",
+      "path": "/api/v1/recommendations/{job_id}/items/{item_id}",
+      "feature": "추천 상세 조회",
+      "kind": "개선·연동",
+      "detail": "대표점 및 구성 요소별 점수 조회",
+      "group": "recommend",
+      "issues": [
+        164
+      ],
+      "owner": "안효원",
+      "primary": [
+        "backend/app/modules/recommendations/router.py",
+        "backend/app/modules/recommendations/service.py",
+        "backend/app/modules/recommendations/result_builder.py",
+        "backend/app/modules/recommendations/spatial_contract.py"
+      ]
+    },
+    {
+      "id": "API-032",
+      "method": "POST",
+      "path": "/api/v1/recommendations/{job_id}/retry",
+      "feature": "추천 작업 재시도",
+      "kind": "개선",
+      "detail": "동일 Snapshot 유지 및 실패 작업 복구",
+      "group": "recommend",
+      "issues": [
+        164
+      ],
+      "owner": "안효원",
+      "primary": [
+        "backend/app/modules/recommendations/router.py",
+        "backend/app/modules/recommendations/service.py",
+        "backend/app/modules/recommendations/job_snapshot.py",
+        "backend/app/modules/recommendations/repository.py",
+        "backend/app/modules/recommendations/lease.py"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "design",
+      "title": "독립생활 설계 및 가용 예산",
+      "issue": 160,
+      "pr": 166,
+      "files": [
+        "backend/app/modules/designs/budget_limit_provider.py",
+        "backend/app/modules/designs/budget_limit_schemas.py",
+        "backend/app/modules/designs/budget_limits.py",
+        "backend/app/modules/designs/calculations.py",
+        "backend/app/modules/designs/expenses.py",
+        "backend/app/modules/designs/revision_validation.py",
+        "backend/app/modules/designs/router.py",
+        "backend/app/modules/designs/schemas.py",
+        "backend/app/modules/designs/service.py",
+        "backend/app/modules/guest/schemas.py",
+        "backend/app/modules/guest/service.py"
+      ],
+      "tests": [
+        "backend/tests/unit/test_budget_limit_provider.py",
+        "backend/tests/unit/test_budget_limits.py",
+        "backend/tests/integration/test_auth.py"
+      ],
+      "docs": [],
+      "extra": [
+        "backend/app/api/router.py"
+      ]
+    },
+    {
+      "id": "market",
+      "title": "시장 시세 비교",
+      "issue": 161,
+      "pr": 168,
+      "files": [
+        "backend/app/modules/market_comparison/__init__.py",
+        "backend/app/modules/market_comparison/router.py",
+        "backend/app/modules/market_comparison/schemas.py",
+        "backend/app/modules/market_comparison/service.py",
+        "backend/app/modules/market_comparison/repository.py",
+        "backend/app/modules/market_comparison/trade_repository.py",
+        "backend/app/modules/market_comparison/commute_provider.py",
+        "backend/app/modules/market_comparison/scope.py",
+        "backend/app/modules/market_comparison/statistics.py",
+        "backend/app/api/router.py"
+      ],
+      "tests": [
+        "backend/tests/unit/test_market_comparison_context.py",
+        "backend/tests/unit/test_market_comparison_service.py",
+        "backend/tests/unit/test_market_statistics.py",
+        "backend/tests/unit/test_trade_repository.py",
+        "backend/tests/integration/test_auth.py"
+      ],
+      "docs": [
+        "docs/api/member_budget_comparison.md"
+      ],
+      "extra": [
+        "backend/app/api/router.py"
+      ]
+    },
+    {
+      "id": "chat",
+      "title": "추천 챗봇",
+      "issue": 162,
+      "pr": 171,
+      "files": [
+        "backend/app/modules/chats/router.py",
+        "backend/app/modules/chats/service.py",
+        "backend/app/modules/chats/schemas.py",
+        "backend/app/modules/chats/repository.py",
+        "backend/app/modules/chats/context.py",
+        "backend/app/modules/chats/dialogue_state.py",
+        "backend/app/modules/chats/model_contract.py",
+        "backend/app/modules/chats/model_request.py",
+        "backend/app/modules/chats/budget_evidence.py",
+        "backend/app/modules/chats/market_evidence.py"
+      ],
+      "tests": [
+        "backend/tests/unit/test_budget_model.py",
+        "backend/tests/unit/test_chat_budget_evidence.py",
+        "backend/tests/unit/test_chat_dialogue_state.py",
+        "backend/tests/unit/test_chat_market_evidence.py",
+        "backend/tests/unit/test_chat_model_context.py",
+        "backend/tests/unit/test_chat_model_request.py",
+        "backend/tests/unit/test_recommendation_model.py",
+        "backend/tests/integration/test_auth.py"
+      ],
+      "docs": [
+        "docs/api/member_recommendation_chat.md",
+        "docs/api/README.md"
+      ],
+      "extra": [
+        "backend/app/integrations/model_http.py",
+        "backend/app/integrations/recommendation_model.py",
+        "backend/app/integrations/budget_model.py",
+        "backend/app/config.py",
+        "backend/app/main.py",
+        ".env.example"
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "title": "생활 유형 및 가중치",
+      "issue": 163,
+      "pr": 172,
+      "files": [
+        "backend/app/modules/designs/lifestyle.py",
+        "backend/app/modules/designs/lifestyle_chat.py",
+        "backend/app/modules/designs/lifestyle_contract.py",
+        "backend/app/modules/designs/lifestyle_evidence.py",
+        "backend/app/modules/designs/lifestyle_schemas.py",
+        "backend/app/modules/designs/weight_history.py",
+        "backend/app/modules/designs/models.py",
+        "backend/app/modules/designs/router.py",
+        "backend/app/modules/account/profile_router.py",
+        "database/migrations/versions/0015_weights_created_at.py"
+      ],
+      "tests": [
+        "backend/tests/unit/test_lifestyle_evidence.py",
+        "backend/tests/unit/test_lifestyle_model.py",
+        "backend/tests/integration/test_auth.py"
+      ],
+      "docs": [
+        "docs/api/member_lifestyle_weights.md",
+        "docs/api/README.md"
+      ],
+      "extra": [
+        "backend/app/integrations/budget_model.py",
+        "backend/app/integrations/model_tool.py",
+        "backend/app/integrations/lifestyle_model.py",
+        "backend/app/config.py",
+        "backend/app/main.py",
+        ".env.example"
+      ]
+    },
+    {
+      "id": "recommend",
+      "title": "주거지역 추천",
+      "issue": 164,
+      "pr": 173,
+      "files": [
+        "backend/app/modules/recommendations/router.py",
+        "backend/app/modules/recommendations/service.py",
+        "backend/app/modules/recommendations/repository.py",
+        "backend/app/modules/recommendations/executor.py",
+        "backend/app/modules/recommendations/data_executor.py",
+        "backend/app/modules/recommendations/data_contract.py",
+        "backend/app/modules/recommendations/data_provider.py",
+        "backend/app/modules/recommendations/mapped_trade_repository.py",
+        "backend/app/modules/recommendations/parquet_provider.py",
+        "backend/app/modules/recommendations/housing_aggregation.py",
+        "backend/app/modules/recommendations/housing_expansion.py",
+        "backend/app/modules/recommendations/local_housing_provider.py",
+        "backend/app/modules/recommendations/spatial_contract.py",
+        "backend/app/modules/recommendations/spatial_provider.py",
+        "backend/app/modules/recommendations/model_contract.py",
+        "backend/app/modules/recommendations/scoring.py",
+        "backend/app/modules/recommendations/result_builder.py",
+        "backend/app/modules/recommendations/job_snapshot.py",
+        "backend/app/modules/recommendations/lease.py",
+        "backend/app/modules/recommendations/runtime.py"
+      ],
+      "tests": [
+        "backend/tests/unit/test_recommendation_data_contract.py",
+        "backend/tests/unit/test_mapped_trade_repository.py",
+        "backend/tests/unit/test_recommendation_parquet_provider.py",
+        "backend/tests/unit/test_housing_aggregation.py",
+        "backend/tests/unit/test_housing_expansion.py",
+        "backend/tests/unit/test_local_housing_provider.py",
+        "backend/tests/unit/test_recommendation_spatial_contract.py",
+        "backend/tests/unit/test_recommendation_evaluation.py",
+        "backend/tests/unit/test_recommendation_scoring.py",
+        "backend/tests/unit/test_recommendation_executor.py",
+        "backend/tests/unit/test_data_recommendation_executor.py",
+        "backend/tests/unit/test_recommendation_job_snapshot.py",
+        "backend/tests/unit/test_recommendation_runtime.py",
+        "backend/tests/unit/test_recommendation_worker_errors.py",
+        "backend/tests/integration/test_auth.py",
+        "backend/tests/integration/test_recommendation_real_data_e2e.py"
+      ],
+      "docs": [
+        "docs/api/member_data_recommendation.md",
+        "docs/api/README.md"
+      ],
+      "extra": [
+        "backend/app/integrations/recommendation_evaluation.py",
+        "backend/app/config.py",
+        "backend/app/main.py",
+        "backend/app/worker.py",
+        "backend/requirements-dev.txt",
+        ".env.example"
+      ]
+    }
+  ],
+  "files": {
+    "backend/tests/integration/test_auth.py": {
+      "path": "backend/tests/integration/test_auth.py",
+      "kind": "수정",
+      "role": "회원 인증, 설계, 챗봇, 가중치, 추천 API 통합 검증",
+      "issues": [
+        160,
+        161,
+        162,
+        163,
+        164
+      ]
+    },
+    "backend/tests/integration/test_recommendation_real_data_e2e.py": {
+      "path": "backend/tests/integration/test_recommendation_real_data_e2e.py",
+      "kind": "신규",
+      "role": "실제 거래 데이터와 MOCK HTTP 모델 서버를 연결한 E2E 검증",
+      "issues": [
+        164
+      ]
+    },
+    "docs/api/README.md": {
+      "path": "docs/api/README.md",
+      "kind": "수정",
+      "role": "API 개발 문서 목록",
+      "issues": [
+        162,
+        163,
+        164
+      ]
+    },
+    "backend/app/modules/designs/budget_limit_provider.py": {
+      "path": "backend/app/modules/designs/budget_limit_provider.py",
+      "kind": "신규",
+      "role": "가용 예산 계산 Provider 인터페이스",
+      "issues": [
+        160
+      ]
+    },
+    "backend/app/modules/designs/budget_limit_schemas.py": {
+      "path": "backend/app/modules/designs/budget_limit_schemas.py",
+      "kind": "신규",
+      "role": "가용 예산 계산 요청·응답 데이터 구조",
+      "issues": [
+        160
+      ]
+    },
+    "backend/app/modules/designs/budget_limits.py": {
+      "path": "backend/app/modules/designs/budget_limits.py",
+      "kind": "신규",
+      "role": "가용 월세 및 보증금 상한 계산 처리",
+      "issues": [
+        160
+      ]
+    },
+    "backend/app/modules/designs/calculations.py": {
+      "path": "backend/app/modules/designs/calculations.py",
+      "kind": "수정",
+      "role": "독립생활 비용 계산 로직",
+      "issues": [
+        160
+      ]
+    },
+    "backend/app/modules/designs/expenses.py": {
+      "path": "backend/app/modules/designs/expenses.py",
+      "kind": "신규",
+      "role": "생활비 합계 및 세부 지출 처리",
+      "issues": [
+        160
+      ]
+    },
+    "backend/app/modules/designs/revision_validation.py": {
+      "path": "backend/app/modules/designs/revision_validation.py",
+      "kind": "신규",
+      "role": "설계 확정 전 필수 조건 검증",
+      "issues": [
+        160
+      ]
+    },
+    "backend/app/modules/designs/router.py": {
+      "path": "backend/app/modules/designs/router.py",
+      "kind": "수정",
+      "role": "독립생활 설계 API Endpoint 정의 / 설계 확정 전 분석 및 챗봇 기반 분석 연결",
+      "issues": [
+        160,
+        163
+      ]
+    },
+    "backend/app/modules/designs/schemas.py": {
+      "path": "backend/app/modules/designs/schemas.py",
+      "kind": "수정",
+      "role": "사용자 입력 및 API 응답 검증",
+      "issues": [
+        160
+      ]
+    },
+    "backend/app/modules/designs/service.py": {
+      "path": "backend/app/modules/designs/service.py",
+      "kind": "수정",
+      "role": "설계 생성, 수정, 계산 및 확정 처리",
+      "issues": [
+        160
+      ]
+    },
+    "backend/app/modules/guest/schemas.py": {
+      "path": "backend/app/modules/guest/schemas.py",
+      "kind": "수정",
+      "role": "비회원 설계 입력 계약 호환성 유지",
+      "issues": [
+        160
+      ]
+    },
+    "backend/app/modules/guest/service.py": {
+      "path": "backend/app/modules/guest/service.py",
+      "kind": "수정",
+      "role": "변경된 계산 구조와 비회원 기능 호환",
+      "issues": [
+        160
+      ]
+    },
+    "backend/tests/unit/test_budget_limit_provider.py": {
+      "path": "backend/tests/unit/test_budget_limit_provider.py",
+      "kind": "테스트",
+      "role": "가용 예산 Provider",
+      "issues": [
+        160
+      ]
+    },
+    "backend/tests/unit/test_budget_limits.py": {
+      "path": "backend/tests/unit/test_budget_limits.py",
+      "kind": "테스트",
+      "role": "가용 예산 산식 및 입력값",
+      "issues": [
+        160
+      ]
+    },
+    "backend/app/modules/market_comparison/__init__.py": {
+      "path": "backend/app/modules/market_comparison/__init__.py",
+      "kind": "신규",
+      "role": "시장 시세 비교 패키지 정의",
+      "issues": [
+        161
+      ]
+    },
+    "backend/app/modules/market_comparison/router.py": {
+      "path": "backend/app/modules/market_comparison/router.py",
+      "kind": "신규",
+      "role": "시장 시세 비교 API Endpoint",
+      "issues": [
+        161
+      ]
+    },
+    "backend/app/modules/market_comparison/schemas.py": {
+      "path": "backend/app/modules/market_comparison/schemas.py",
+      "kind": "신규",
+      "role": "시장 비교 요청·응답 및 내부 데이터 계약",
+      "issues": [
+        161
+      ]
+    },
+    "backend/app/modules/market_comparison/service.py": {
+      "path": "backend/app/modules/market_comparison/service.py",
+      "kind": "신규",
+      "role": "가용 예산 및 시장 월세 비교 실행",
+      "issues": [
+        161
+      ]
+    },
+    "backend/app/modules/market_comparison/repository.py": {
+      "path": "backend/app/modules/market_comparison/repository.py",
+      "kind": "신규",
+      "role": "사용자 설계 및 계산 결과 조회",
+      "issues": [
+        161
+      ]
+    },
+    "backend/app/modules/market_comparison/trade_repository.py": {
+      "path": "backend/app/modules/market_comparison/trade_repository.py",
+      "kind": "신규",
+      "role": "거래 데이터 SQL 조회 및 표본 집계",
+      "issues": [
+        161
+      ]
+    },
+    "backend/app/modules/market_comparison/commute_provider.py": {
+      "path": "backend/app/modules/market_comparison/commute_provider.py",
+      "kind": "신규",
+      "role": "통근 조건 평가 인터페이스",
+      "issues": [
+        161
+      ]
+    },
+    "backend/app/modules/market_comparison/scope.py": {
+      "path": "backend/app/modules/market_comparison/scope.py",
+      "kind": "신규",
+      "role": "사용자 주거 조건을 거래 조회 조건으로 변환",
+      "issues": [
+        161
+      ]
+    },
+    "backend/app/modules/market_comparison/statistics.py": {
+      "path": "backend/app/modules/market_comparison/statistics.py",
+      "kind": "신규",
+      "role": "월세 중앙값 및 예산 충족 여부 계산",
+      "issues": [
+        161
+      ]
+    },
+    "backend/app/api/router.py": {
+      "path": "backend/app/api/router.py",
+      "kind": "수정",
+      "role": "전체 API Router 등록 및 신규 시장 비교 Router 연결",
+      "issues": [
+        161
+      ]
+    },
+    "backend/tests/unit/test_market_comparison_context.py": {
+      "path": "backend/tests/unit/test_market_comparison_context.py",
+      "kind": "테스트",
+      "role": "시장 비교 조건",
+      "issues": [
+        161
+      ]
+    },
+    "backend/tests/unit/test_market_comparison_service.py": {
+      "path": "backend/tests/unit/test_market_comparison_service.py",
+      "kind": "테스트",
+      "role": "시장 비교 처리 흐름",
+      "issues": [
+        161
+      ]
+    },
+    "backend/tests/unit/test_market_statistics.py": {
+      "path": "backend/tests/unit/test_market_statistics.py",
+      "kind": "테스트",
+      "role": "중앙값 및 예산 비교 산식",
+      "issues": [
+        161
+      ]
+    },
+    "backend/tests/unit/test_trade_repository.py": {
+      "path": "backend/tests/unit/test_trade_repository.py",
+      "kind": "테스트",
+      "role": "거래 SQL 및 조회 조건",
+      "issues": [
+        161
+      ]
+    },
+    "docs/api/member_budget_comparison.md": {
+      "path": "docs/api/member_budget_comparison.md",
+      "kind": "신규",
+      "role": "시장 시세 비교 API 개발 명세",
+      "issues": [
+        161
+      ]
+    },
+    "backend/app/modules/chats/router.py": {
+      "path": "backend/app/modules/chats/router.py",
+      "kind": "수정",
+      "role": "챗봇 API 및 모델 Provider 연결",
+      "issues": [
+        162
+      ]
+    },
+    "backend/app/modules/chats/service.py": {
+      "path": "backend/app/modules/chats/service.py",
+      "kind": "수정",
+      "role": "대화 처리, 모델 호출 및 결과 저장",
+      "issues": [
+        162
+      ]
+    },
+    "backend/app/modules/chats/schemas.py": {
+      "path": "backend/app/modules/chats/schemas.py",
+      "kind": "수정",
+      "role": "메시지 및 컨텍스트 데이터 계약",
+      "issues": [
+        162
+      ]
+    },
+    "backend/app/modules/chats/repository.py": {
+      "path": "backend/app/modules/chats/repository.py",
+      "kind": "수정",
+      "role": "대화 이력 및 저장 데이터 조회",
+      "issues": [
+        162
+      ]
+    },
+    "backend/app/modules/chats/context.py": {
+      "path": "backend/app/modules/chats/context.py",
+      "kind": "수정",
+      "role": "조건별 제안·확정·삭제 상태 관리",
+      "issues": [
+        162
+      ]
+    },
+    "backend/app/modules/chats/dialogue_state.py": {
+      "path": "backend/app/modules/chats/dialogue_state.py",
+      "kind": "신규",
+      "role": "추천 대화 단계 및 진행 조건 판단",
+      "issues": [
+        162
+      ]
+    },
+    "backend/app/modules/chats/model_contract.py": {
+      "path": "backend/app/modules/chats/model_contract.py",
+      "kind": "신규",
+      "role": "추천 챗봇 모델 입출력 계약",
+      "issues": [
+        162
+      ]
+    },
+    "backend/app/modules/chats/model_request.py": {
+      "path": "backend/app/modules/chats/model_request.py",
+      "kind": "신규",
+      "role": "모델 요청 구성 및 개인정보 마스킹",
+      "issues": [
+        162
+      ]
+    },
+    "backend/app/modules/chats/budget_evidence.py": {
+      "path": "backend/app/modules/chats/budget_evidence.py",
+      "kind": "신규",
+      "role": "가용 예산 계산 근거 검증",
+      "issues": [
+        162
+      ]
+    },
+    "backend/app/modules/chats/market_evidence.py": {
+      "path": "backend/app/modules/chats/market_evidence.py",
+      "kind": "신규",
+      "role": "시장 시세 비교 근거 검증",
+      "issues": [
+        162
+      ]
+    },
+    "backend/tests/unit/test_budget_model.py": {
+      "path": "backend/tests/unit/test_budget_model.py",
+      "kind": "테스트",
+      "role": "예산 모델 HTTP 통신",
+      "issues": [
+        162
+      ]
+    },
+    "backend/tests/unit/test_chat_budget_evidence.py": {
+      "path": "backend/tests/unit/test_chat_budget_evidence.py",
+      "kind": "테스트",
+      "role": "챗봇 예산 계산 근거",
+      "issues": [
+        162
+      ]
+    },
+    "backend/tests/unit/test_chat_dialogue_state.py": {
+      "path": "backend/tests/unit/test_chat_dialogue_state.py",
+      "kind": "테스트",
+      "role": "챗봇 대화 단계",
+      "issues": [
+        162
+      ]
+    },
+    "backend/tests/unit/test_chat_market_evidence.py": {
+      "path": "backend/tests/unit/test_chat_market_evidence.py",
+      "kind": "테스트",
+      "role": "시장 비교 근거",
+      "issues": [
+        162
+      ]
+    },
+    "backend/tests/unit/test_chat_model_context.py": {
+      "path": "backend/tests/unit/test_chat_model_context.py",
+      "kind": "테스트",
+      "role": "모델 컨텍스트",
+      "issues": [
+        162
+      ]
+    },
+    "backend/tests/unit/test_chat_model_request.py": {
+      "path": "backend/tests/unit/test_chat_model_request.py",
+      "kind": "테스트",
+      "role": "모델 요청 구성",
+      "issues": [
+        162
+      ]
+    },
+    "backend/tests/unit/test_recommendation_model.py": {
+      "path": "backend/tests/unit/test_recommendation_model.py",
+      "kind": "테스트",
+      "role": "추천 챗봇 모델 Client",
+      "issues": [
+        162
+      ]
+    },
+    "docs/api/member_recommendation_chat.md": {
+      "path": "docs/api/member_recommendation_chat.md",
+      "kind": "신규",
+      "role": "추천 챗봇 및 모델 연동 명세",
+      "issues": [
+        162
+      ]
+    },
+    "backend/app/integrations/model_http.py": {
+      "path": "backend/app/integrations/model_http.py",
+      "kind": "변경",
+      "role": "내부 모델 HTTP 통신, 인증 및 오류 처리",
+      "issues": [
+        162
+      ]
+    },
+    "backend/app/integrations/recommendation_model.py": {
+      "path": "backend/app/integrations/recommendation_model.py",
+      "kind": "변경",
+      "role": "추천 챗봇 Supervisor 호출",
+      "issues": [
+        162
+      ]
+    },
+    "backend/app/integrations/budget_model.py": {
+      "path": "backend/app/integrations/budget_model.py",
+      "kind": "변경",
+      "role": "가용 예산 모델 호출",
+      "issues": [
+        162,
+        163
+      ]
+    },
+    "backend/app/modules/designs/lifestyle.py": {
+      "path": "backend/app/modules/designs/lifestyle.py",
+      "kind": "수정",
+      "role": "생활 유형 질문, 분석 및 가중치 저장",
+      "issues": [
+        163
+      ]
+    },
+    "backend/app/modules/designs/lifestyle_chat.py": {
+      "path": "backend/app/modules/designs/lifestyle_chat.py",
+      "kind": "신규",
+      "role": "챗봇 대화 기반 생활 유형 분석",
+      "issues": [
+        163
+      ]
+    },
+    "backend/app/modules/designs/lifestyle_contract.py": {
+      "path": "backend/app/modules/designs/lifestyle_contract.py",
+      "kind": "신규",
+      "role": "생활 유형 모델 입출력 계약",
+      "issues": [
+        163
+      ]
+    },
+    "backend/app/modules/designs/lifestyle_evidence.py": {
+      "path": "backend/app/modules/designs/lifestyle_evidence.py",
+      "kind": "신규",
+      "role": "사용자 발화 및 모델 추론 근거 검증",
+      "issues": [
+        163
+      ]
+    },
+    "backend/app/modules/designs/lifestyle_schemas.py": {
+      "path": "backend/app/modules/designs/lifestyle_schemas.py",
+      "kind": "수정",
+      "role": "생활 유형 및 가중치 API 스키마",
+      "issues": [
+        163
+      ]
+    },
+    "backend/app/modules/designs/weight_history.py": {
+      "path": "backend/app/modules/designs/weight_history.py",
+      "kind": "신규",
+      "role": "최근 확정 가중치 조회",
+      "issues": [
+        163
+      ]
+    },
+    "backend/app/modules/designs/models.py": {
+      "path": "backend/app/modules/designs/models.py",
+      "kind": "수정",
+      "role": "가중치 저장 ORM 및 생성 시각 관리",
+      "issues": [
+        163
+      ]
+    },
+    "backend/app/modules/account/profile_router.py": {
+      "path": "backend/app/modules/account/profile_router.py",
+      "kind": "수정",
+      "role": "최근 가중치 조회 API 등록",
+      "issues": [
+        163
+      ]
+    },
+    "database/migrations/versions/0015_weights_created_at.py": {
+      "path": "database/migrations/versions/0015_weights_created_at.py",
+      "kind": "신규",
+      "role": "가중치 생성 시각 컬럼 마이그레이션 정의 · 공용 DB 적용 미검증",
+      "issues": [
+        163
+      ]
+    },
+    "backend/tests/unit/test_lifestyle_evidence.py": {
+      "path": "backend/tests/unit/test_lifestyle_evidence.py",
+      "kind": "테스트",
+      "role": "생활 유형 추론 근거",
+      "issues": [
+        163
+      ]
+    },
+    "backend/tests/unit/test_lifestyle_model.py": {
+      "path": "backend/tests/unit/test_lifestyle_model.py",
+      "kind": "테스트",
+      "role": "생활 유형 모델 Client",
+      "issues": [
+        163
+      ]
+    },
+    "docs/api/member_lifestyle_weights.md": {
+      "path": "docs/api/member_lifestyle_weights.md",
+      "kind": "신규",
+      "role": "생활 유형 및 가중치 개발 명세",
+      "issues": [
+        163
+      ]
+    },
+    "backend/app/integrations/model_tool.py": {
+      "path": "backend/app/integrations/model_tool.py",
+      "kind": "변경",
+      "role": "모델 Tool 공통 응답 구조",
+      "issues": [
+        163
+      ]
+    },
+    "backend/app/integrations/lifestyle_model.py": {
+      "path": "backend/app/integrations/lifestyle_model.py",
+      "kind": "변경",
+      "role": "생활 유형 분류 및 가중치 제안 모델 호출",
+      "issues": [
+        163
+      ]
+    },
+    "backend/app/modules/recommendations/router.py": {
+      "path": "backend/app/modules/recommendations/router.py",
+      "kind": "수정",
+      "role": "추천 요청 및 결과 조회 API 연결",
+      "issues": [
+        164
+      ]
+    },
+    "backend/app/modules/recommendations/service.py": {
+      "path": "backend/app/modules/recommendations/service.py",
+      "kind": "수정",
+      "role": "Job 접수, 실행, 완료 및 재시도 관리",
+      "issues": [
+        164
+      ]
+    },
+    "backend/app/modules/recommendations/repository.py": {
+      "path": "backend/app/modules/recommendations/repository.py",
+      "kind": "수정",
+      "role": "Job 조회, 선점 및 실행 모드 분리",
+      "issues": [
+        164
+      ]
+    },
+    "backend/app/modules/recommendations/executor.py": {
+      "path": "backend/app/modules/recommendations/executor.py",
+      "kind": "신규",
+      "role": "추천 연산 실행 인터페이스",
+      "issues": [
+        164
+      ]
+    },
+    "backend/app/modules/recommendations/data_executor.py": {
+      "path": "backend/app/modules/recommendations/data_executor.py",
+      "kind": "신규",
+      "role": "실제 거래 데이터 기반 추천 실행",
+      "issues": [
+        164
+      ]
+    },
+    "backend/app/modules/recommendations/data_contract.py": {
+      "path": "backend/app/modules/recommendations/data_contract.py",
+      "kind": "신규",
+      "role": "거래 및 추천 후보 데이터 계약",
+      "issues": [
+        164
+      ]
+    },
+    "backend/app/modules/recommendations/data_provider.py": {
+      "path": "backend/app/modules/recommendations/data_provider.py",
+      "kind": "신규",
+      "role": "데이터 조회 Provider 인터페이스",
+      "issues": [
+        164
+      ]
+    },
+    "backend/app/modules/recommendations/mapped_trade_repository.py": {
+      "path": "backend/app/modules/recommendations/mapped_trade_repository.py",
+      "kind": "신규",
+      "role": "거래 원장과 행정동 매핑 결합",
+      "issues": [
+        164
+      ]
+    },
+    "backend/app/modules/recommendations/parquet_provider.py": {
+      "path": "backend/app/modules/recommendations/parquet_provider.py",
+      "kind": "신규",
+      "role": "Parquet 파일 조회 및 SHA-256 검증",
+      "issues": [
+        164
+      ]
+    },
+    "backend/app/modules/recommendations/housing_aggregation.py": {
+      "path": "backend/app/modules/recommendations/housing_aggregation.py",
+      "kind": "신규",
+      "role": "행정동별 유효 거래 및 예산 충족 표본 집계",
+      "issues": [
+        164
+      ]
+    },
+    "backend/app/modules/recommendations/housing_expansion.py": {
+      "path": "backend/app/modules/recommendations/housing_expansion.py",
+      "kind": "신규",
+      "role": "표본 부족 시 공간 범위 확장 알고리즘",
+      "issues": [
+        164
+      ]
+    },
+    "backend/app/modules/recommendations/local_housing_provider.py": {
+      "path": "backend/app/modules/recommendations/local_housing_provider.py",
+      "kind": "신규",
+      "role": "로컬 거래 데이터 및 행정동 마스터 연동",
+      "issues": [
+        164
+      ]
+    },
+    "backend/app/modules/recommendations/spatial_contract.py": {
+      "path": "backend/app/modules/recommendations/spatial_contract.py",
+      "kind": "신규",
+      "role": "대표점, 통근 및 생활시설 데이터 계약",
+      "issues": [
+        164
+      ]
+    },
+    "backend/app/modules/recommendations/spatial_provider.py": {
+      "path": "backend/app/modules/recommendations/spatial_provider.py",
+      "kind": "신규",
+      "role": "공간 평가 Provider 인터페이스",
+      "issues": [
+        164
+      ]
+    },
+    "backend/app/modules/recommendations/model_contract.py": {
+      "path": "backend/app/modules/recommendations/model_contract.py",
+      "kind": "신규",
+      "role": "추천 모델 요청 및 응답 계약",
+      "issues": [
+        164
+      ]
+    },
+    "backend/app/modules/recommendations/scoring.py": {
+      "path": "backend/app/modules/recommendations/scoring.py",
+      "kind": "신규",
+      "role": "구성 요소별 점수 및 가중합 순위 계산",
+      "issues": [
+        164
+      ]
+    },
+    "backend/app/modules/recommendations/result_builder.py": {
+      "path": "backend/app/modules/recommendations/result_builder.py",
+      "kind": "신규",
+      "role": "추천 목록 및 상세 응답 생성",
+      "issues": [
+        164
+      ]
+    },
+    "backend/app/modules/recommendations/job_snapshot.py": {
+      "path": "backend/app/modules/recommendations/job_snapshot.py",
+      "kind": "신규",
+      "role": "사용자 조건, 데이터 판본 및 실행 정책 고정",
+      "issues": [
+        164
+      ]
+    },
+    "backend/app/modules/recommendations/lease.py": {
+      "path": "backend/app/modules/recommendations/lease.py",
+      "kind": "신규",
+      "role": "Worker Heartbeat 및 장애 복구",
+      "issues": [
+        164
+      ]
+    },
+    "backend/app/modules/recommendations/runtime.py": {
+      "path": "backend/app/modules/recommendations/runtime.py",
+      "kind": "신규",
+      "role": "실행 환경 설정 및 Provider Factory",
+      "issues": [
+        164
+      ]
+    },
+    "backend/tests/unit/test_recommendation_data_contract.py": {
+      "path": "backend/tests/unit/test_recommendation_data_contract.py",
+      "kind": "테스트",
+      "role": "추천 거래 데이터 계약",
+      "issues": [
+        164
+      ]
+    },
+    "backend/tests/unit/test_mapped_trade_repository.py": {
+      "path": "backend/tests/unit/test_mapped_trade_repository.py",
+      "kind": "테스트",
+      "role": "거래 및 행정동 매핑",
+      "issues": [
+        164
+      ]
+    },
+    "backend/tests/unit/test_recommendation_parquet_provider.py": {
+      "path": "backend/tests/unit/test_recommendation_parquet_provider.py",
+      "kind": "테스트",
+      "role": "실제 데이터 파일 조회 및 무결성",
+      "issues": [
+        164
+      ]
+    },
+    "backend/tests/unit/test_housing_aggregation.py": {
+      "path": "backend/tests/unit/test_housing_aggregation.py",
+      "kind": "테스트",
+      "role": "주거비 거래 표본 집계",
+      "issues": [
+        164
+      ]
+    },
+    "backend/tests/unit/test_housing_expansion.py": {
+      "path": "backend/tests/unit/test_housing_expansion.py",
+      "kind": "테스트",
+      "role": "공간 표본 확장",
+      "issues": [
+        164
+      ]
+    },
+    "backend/tests/unit/test_local_housing_provider.py": {
+      "path": "backend/tests/unit/test_local_housing_provider.py",
+      "kind": "테스트",
+      "role": "로컬 데이터 Provider",
+      "issues": [
+        164
+      ]
+    },
+    "backend/tests/unit/test_recommendation_spatial_contract.py": {
+      "path": "backend/tests/unit/test_recommendation_spatial_contract.py",
+      "kind": "테스트",
+      "role": "공간 평가 계약",
+      "issues": [
+        164
+      ]
+    },
+    "backend/tests/unit/test_recommendation_evaluation.py": {
+      "path": "backend/tests/unit/test_recommendation_evaluation.py",
+      "kind": "테스트",
+      "role": "추천 모델 통신",
+      "issues": [
+        164
+      ]
+    },
+    "backend/tests/unit/test_recommendation_scoring.py": {
+      "path": "backend/tests/unit/test_recommendation_scoring.py",
+      "kind": "테스트",
+      "role": "추천 점수 및 순위",
+      "issues": [
+        164
+      ]
+    },
+    "backend/tests/unit/test_recommendation_executor.py": {
+      "path": "backend/tests/unit/test_recommendation_executor.py",
+      "kind": "테스트",
+      "role": "추천 실행 인터페이스",
+      "issues": [
+        164
+      ]
+    },
+    "backend/tests/unit/test_data_recommendation_executor.py": {
+      "path": "backend/tests/unit/test_data_recommendation_executor.py",
+      "kind": "테스트",
+      "role": "실제 데이터 기반 추천 Executor",
+      "issues": [
+        164
+      ]
+    },
+    "backend/tests/unit/test_recommendation_job_snapshot.py": {
+      "path": "backend/tests/unit/test_recommendation_job_snapshot.py",
+      "kind": "테스트",
+      "role": "Job 실행 조건 및 판본",
+      "issues": [
+        164
+      ]
+    },
+    "backend/tests/unit/test_recommendation_runtime.py": {
+      "path": "backend/tests/unit/test_recommendation_runtime.py",
+      "kind": "테스트",
+      "role": "환경설정 및 Factory",
+      "issues": [
+        164
+      ]
+    },
+    "backend/tests/unit/test_recommendation_worker_errors.py": {
+      "path": "backend/tests/unit/test_recommendation_worker_errors.py",
+      "kind": "테스트",
+      "role": "Worker 장애 및 Heartbeat",
+      "issues": [
+        164
+      ]
+    },
+    "docs/api/member_data_recommendation.md": {
+      "path": "docs/api/member_data_recommendation.md",
+      "kind": "신규",
+      "role": "실제 데이터 추천, Worker 및 실행 정책 명세",
+      "issues": [
+        164
+      ]
+    },
+    "backend/app/integrations/recommendation_evaluation.py": {
+      "path": "backend/app/integrations/recommendation_evaluation.py",
+      "kind": "신규",
+      "role": "행정동 추천 평가 모델 M-007 호출",
+      "issues": [
+        164
+      ]
+    },
+    "backend/app/config.py": {
+      "path": "backend/app/config.py",
+      "kind": "수정",
+      "role": "모델 서버 및 추천 실행 환경 설정",
+      "issues": [
+        162,
+        163,
+        164
+      ]
+    },
+    "backend/app/main.py": {
+      "path": "backend/app/main.py",
+      "kind": "수정",
+      "role": "FastAPI 초기화 및 Provider 연결",
+      "issues": [
+        162,
+        163,
+        164
+      ]
+    },
+    "backend/app/worker.py": {
+      "path": "backend/app/worker.py",
+      "kind": "수정",
+      "role": "추천, 회원 탈퇴, 보고서 비동기 작업 처리",
+      "issues": [
+        164
+      ]
+    },
+    "backend/requirements-dev.txt": {
+      "path": "backend/requirements-dev.txt",
+      "kind": "수정",
+      "role": "개발 및 테스트 의존성 관리",
+      "issues": [
+        164
+      ]
+    },
+    ".env.example": {
+      "path": ".env.example",
+      "kind": "수정",
+      "role": "환경변수 설정 예시",
+      "issues": [
+        162,
+        163,
+        164
+      ]
+    }
+  },
+  "common": [
+    "backend/app/config.py",
+    "backend/app/main.py",
+    "backend/app/api/router.py",
+    "backend/app/worker.py",
+    "backend/requirements-dev.txt",
+    ".env.example"
+  ],
+  "integrations": [
+    "backend/app/integrations/model_http.py",
+    "backend/app/integrations/recommendation_model.py",
+    "backend/app/integrations/budget_model.py",
+    "backend/app/config.py",
+    "backend/app/main.py",
+    ".env.example",
+    "backend/app/integrations/model_tool.py",
+    "backend/app/integrations/lifestyle_model.py",
+    "backend/app/integrations/recommendation_evaluation.py",
+    "backend/app/worker.py",
+    "backend/requirements-dev.txt"
+  ],
+  "tests": [
+    "backend/tests/unit/test_budget_limit_provider.py",
+    "backend/tests/unit/test_budget_limits.py",
+    "backend/tests/unit/test_market_comparison_context.py",
+    "backend/tests/unit/test_market_comparison_service.py",
+    "backend/tests/unit/test_market_statistics.py",
+    "backend/tests/unit/test_trade_repository.py",
+    "backend/tests/unit/test_budget_model.py",
+    "backend/tests/unit/test_chat_budget_evidence.py",
+    "backend/tests/unit/test_chat_dialogue_state.py",
+    "backend/tests/unit/test_chat_market_evidence.py",
+    "backend/tests/unit/test_chat_model_context.py",
+    "backend/tests/unit/test_chat_model_request.py",
+    "backend/tests/unit/test_recommendation_model.py",
+    "backend/tests/unit/test_lifestyle_evidence.py",
+    "backend/tests/unit/test_lifestyle_model.py",
+    "backend/tests/unit/test_recommendation_data_contract.py",
+    "backend/tests/unit/test_mapped_trade_repository.py",
+    "backend/tests/unit/test_recommendation_parquet_provider.py",
+    "backend/tests/unit/test_housing_aggregation.py",
+    "backend/tests/unit/test_housing_expansion.py",
+    "backend/tests/unit/test_local_housing_provider.py",
+    "backend/tests/unit/test_recommendation_spatial_contract.py",
+    "backend/tests/unit/test_recommendation_evaluation.py",
+    "backend/tests/unit/test_recommendation_scoring.py",
+    "backend/tests/unit/test_recommendation_executor.py",
+    "backend/tests/unit/test_data_recommendation_executor.py",
+    "backend/tests/unit/test_recommendation_job_snapshot.py",
+    "backend/tests/unit/test_recommendation_runtime.py",
+    "backend/tests/unit/test_recommendation_worker_errors.py",
+    "backend/tests/integration/test_auth.py",
+    "backend/tests/integration/test_recommendation_real_data_e2e.py"
+  ],
+  "docs": [
+    "docs/api/README.md",
+    "docs/api/member_budget_comparison.md",
+    "docs/api/member_recommendation_chat.md",
+    "docs/api/member_lifestyle_weights.md",
+    "docs/api/member_data_recommendation.md"
+  ],
+  "prs": [
+    {
+      "issue": 160,
+      "pr": 166,
+      "title": "독립생활 예산 상한 및 설계 개선",
+      "status": "머지 완료",
+      "time": "15:43"
+    },
+    {
+      "issue": 161,
+      "pr": 168,
+      "title": "가용 예산 및 시장 시세 비교",
+      "status": "머지 완료",
+      "time": "16:35"
+    },
+    {
+      "issue": 162,
+      "pr": 171,
+      "title": "추천 챗봇 및 모델 연동",
+      "status": "머지 완료",
+      "time": "17:21"
+    },
+    {
+      "issue": 163,
+      "pr": 172,
+      "title": "생활 유형 및 추천 가중치",
+      "status": "머지 완료",
+      "time": "18:14"
+    },
+    {
+      "issue": 164,
+      "pr": 173,
+      "title": "실제 거래 기반 추천 및 Worker",
+      "status": "개발 연동 머지 완료",
+      "time": "19:43"
+    },
+    {
+      "issue": 165,
+      "pr": null,
+      "title": "회원 추천 전체 E2E 검증",
+      "status": "작업 예정",
+      "time": "-"
+    }
+  ],
+  "results": [
+    [
+      "백엔드 단위 테스트",
+      "570 passed"
+    ],
+    [
+      "개발용 추천 통합 테스트",
+      "8 passed"
+    ],
+    [
+      "실제 거래 데이터 기반 E2E",
+      "1 passed"
+    ],
+    [
+      "E2E 테스트 소요 시간",
+      "20.49초"
+    ],
+    [
+      "거래 원장 데이터",
+      "633,062건"
+    ],
+    [
+      "행정동 매핑 데이터",
+      "427,852건"
+    ],
+    [
+      "결합된 월세 거래 데이터",
+      "311,859건"
+    ],
+    [
+      "전체 후보 행정동",
+      "427개"
+    ],
+    [
+      "점수 산출 행정동",
+      "370개"
+    ],
+    [
+      "미평가 행정동",
+      "57개"
+    ],
+    [
+      "추천 목록 반환 항목",
+      "12개"
+    ],
+    [
+      "모델 HTTP 호출",
+      "1회"
+    ]
+  ],
+  "remaining": [
+    [
+      "#165 회원 추천 전체 E2E",
+      "작업 예정"
+    ],
+    [
+      "실제 모델 서버 LIVE 연동",
+      "협의 대기"
+    ],
+    [
+      "실제 통근 및 생활시설 평가",
+      "연동 대기"
+    ],
+    [
+      "실제 좌표 기반 공간 표본 확장",
+      "연동 대기"
+    ],
+    [
+      "PostgreSQL 스키마 정합성",
+      "DB 확정 대기"
+    ],
+    [
+      "Alembic 마이그레이션 검증",
+      "보류"
+    ],
+    [
+      "Worker PostgreSQL 동시성 검증",
+      "보류"
+    ],
+    [
+      "운영 데이터 승인",
+      "보류"
+    ],
+    [
+      "전체 백엔드 최종 회귀 테스트",
+      "결과 미확인"
+    ],
+    [
+      "정적 OpenAPI 명세 갱신",
+      "예정"
+    ]
+  ],
+  "internal": [
+    [
+      "M-001",
+      "POST",
+      "/internal/v1/chats/recommend",
+      "추천 챗봇 Supervisor",
+      "backend/app/integrations/recommendation_model.py",
+      "호출 코드 · LIVE 미확인"
+    ],
+    [
+      "M-003",
+      "POST",
+      "/internal/v1/budget/calculate",
+      "가용 예산 모델",
+      "backend/app/integrations/budget_model.py",
+      "호출 코드 · LIVE 미확인"
+    ],
+    [
+      "M-005",
+      "POST",
+      "/internal/v1/lifestyle/analyze",
+      "생활 유형 분석",
+      "backend/app/integrations/lifestyle_model.py",
+      "호출 코드 · LIVE 미확인"
+    ],
+    [
+      "M-007",
+      "POST",
+      "/internal/v1/recommendations/evaluate",
+      "행정동 추천 평가",
+      "backend/app/integrations/recommendation_evaluation.py",
+      "MOCK HTTP 검증 범위 · LIVE 미확인"
+    ]
+  ]
+}
 </script>
 <script type="application/json" id="workspace-data">
 {
@@ -1602,10 +3338,12 @@ const API_CATALOG=JSON.parse($('api-catalog').textContent);
 const API_STATES=['미확인','미구현','개발 중','Mock 구현','구현 완료','테스트 통과','수정 필요'];
 const API_ROUTE=['미확인','일치','미발견'];
 const bundled=JSON.parse($('workspace-data').textContent);
+const BE_DATA=JSON.parse($('backend-detail-data').textContent);
+const BE_STAGES=[['backend','백엔드 구현'],['unit','단위 테스트'],['integration','통합 테스트'],['pr','PR 머지'],['frontend','프론트엔드 연동'],['live','실제 모델 연동'],['postgres','PostgreSQL 연동'],['final','최종 서비스 검증']];
 const roles=['PM','백엔드','인프라','AI 모델','APM','공통'];
 const roleNames={'PM':'PM · 데이터 엔지니어링','백엔드':'백엔드 · 데이터베이스','인프라':'인프라 · 데이터','AI 모델':'AI 모델 · 추천 시스템','APM':'APM · 프론트엔드','공통':'공통'};
-const menu=[['dashboard','01','전체 현황'],['analysis','02','현황 분석'],['weekly','03','주간 리포트'],['team','04','팀원별 업무'],['tasks','05','작업 관리'],['schedule','06','일정 · 산출물'],['meetings','07','회의록'],['mentor','08','멘토 Q&A'],['risks','09','리스크 · 의사결정'],['apis','10','API 체크리스트']];
-const navGroups=[{name:'전체 현황',ids:['dashboard'],icon:'M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z'},{name:'현황 분석',ids:['analysis'],icon:'M3 3v18h18 M7 16v-5 M12 16V6 M17 16v-8'},{name:'주간 업무',ids:['weekly','team'],icon:'M4 5h16v16H4z M8 3v4 M16 3v4 M4 10h16 M8 14h3 M8 17h7'},{name:'작업 관리',ids:['tasks'],icon:'M8 4h12v16H4V8 M8 4v4H4 M8 13l2 2 5-5 M8 18h8'},{name:'API 개발',ids:['apis'],icon:'M9 7l-5 5 5 5 M15 7l5 5-5 5 M13 4l-2 16'},{name:'일정 · 산출물',ids:['schedule'],icon:'M4 6h16v15H4z M8 3v6 M16 3v6 M4 11h16 M8 15h3 M14 15h3'},{name:'회의 · 검토',ids:['meetings','mentor','risks'],icon:'M3 4h18v13H10l-5 4v-4H3z M7 8h10 M7 12h7'}];
+const menu=[['dashboard','01','전체 현황'],['analysis','02','현황 분석'],['weekly','03','주간 리포트'],['team','04','팀원별 업무'],['tasks','05','작업 관리'],['schedule','06','일정 · 산출물'],['meetings','07','회의록'],['mentor','08','멘토 Q&A'],['risks','09','리스크 · 의사결정'],['apis','10','API 체크리스트'],['backendDetail','11','백엔드 개발 명세']];
+const navGroups=[{name:'전체 현황',ids:['dashboard'],icon:'M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z'},{name:'현황 분석',ids:['analysis'],icon:'M3 3v18h18 M7 16v-5 M12 16V6 M17 16v-8'},{name:'주간 업무',ids:['weekly','team'],icon:'M4 5h16v16H4z M8 3v4 M16 3v4 M4 10h16 M8 14h3 M8 17h7'},{name:'작업 관리',ids:['tasks'],icon:'M8 4h12v16H4V8 M8 4v4H4 M8 13l2 2 5-5 M8 18h8'},{name:'API 개발',ids:['apis','backendDetail'],icon:'M9 7l-5 5 5 5 M15 7l5 5-5 5 M13 4l-2 16'},{name:'일정 · 산출물',ids:['schedule'],icon:'M4 6h16v15H4z M8 3v6 M16 3v6 M4 11h16 M8 15h3 M14 15h3'},{name:'회의 · 검토',ids:['meetings','mentor','risks'],icon:'M3 4h18v13H10l-5 4v-4H3z M7 8h10 M7 12h7'}];
 function navIcon(path){const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('aria-hidden','true');const p=document.createElementNS(svg.namespaceURI,'path');p.setAttribute('d',path);svg.append(p);return svg;}
 const weekDates=[['2026-12-07','12.07–12.11'],['2026-12-14','12.14–12.18'],['2026-12-21','12.21–12.24'],['2026-12-28','12.28–12.31'],['2027-01-04','01.04–01.08'],['2027-01-11','01.11–01.15'],['2027-01-18','01.18–01.22'],['2027-01-25','01.25–01.29']];
 const taskStates=['예정','진행 중','검토 중','차단','완료','보류'];const docStates=['미확인','작성 중','검토 중','제출완료','수정 필요','해당 없음'];const qaStates=['답변 초안','검증 필요','준비 완료','실제 질문','답변 완료'];
@@ -1614,7 +3352,8 @@ const date=x=>string(x)&&/^\d{4}-\d{2}-\d{2}$/.test(x)&&!isNaN(Date.parse(x))&&n
 const fields=(o,ks)=>object(o)&&ks.every(k=>string(o[k]));
 const unique=a=>new Set(a.map(x=>x.id)).size===a.length;
 function validReport(r){return fields(r,['id','start','end','updated','title','summary','nextPeriod','conclusion'])&&date(r.start)&&date(r.end)&&r.id===r.start&&r.start<=r.end&&array(r.metrics,m=>fields(m,['label','value','unit','note'])&&(m.progress===undefined||(Number.isFinite(m.progress)&&m.progress>=0&&m.progress<=100)))&&array(r.areas,row(3))&&array(r.members,m=>fields(m,['name','role'])&&array(m.groups,g=>fields(g,['title'])&&strings(g.items))&&array(m.issues,n=>Number.isSafeInteger(n)&&n>0))&&array(r.decisions,row(2))&&array(r.flow,row(2))&&array(r.next,row(3))&&array(r.risks,row(3))&&strings(r.notes)&&array(r.links,l=>fields(l,['label','url']));}
-function valid(s){return object(s)&&s.version===2&&Number.isSafeInteger(s.revision)&&s.revision>=1&&array(s.reports,validReport)&&unique(s.reports)&&array(s.tasks,t=>fields(t,['id','week','owner','title','priority','status','due','criteria','dependency','note'])&&date(t.week)&&(!t.due||date(t.due))&&taskStates.includes(t.status))&&unique(s.tasks)&&array(s.deliverables,d=>fields(d,['id','phase','title','status','due','owner','note'])&&Number.isInteger(d.week)&&d.week>=1&&d.week<=8&&(!d.due||date(d.due))&&docStates.includes(d.status))&&unique(s.deliverables)&&array(s.meetings,m=>fields(m,['id','date','type','title','time','participants','status','agenda','decisions','actions','note'])&&date(m.date))&&unique(s.meetings)&&array(s.questions,q=>fields(q,['id','week','owner','category','question','answer','evidence','status','note'])&&date(q.week)&&qaStates.includes(q.status))&&unique(s.questions)&&(s.apiChecks===undefined||(object(s.apiChecks)&&Object.entries(s.apiChecks).every(([id,v])=>API_CATALOG.some(a=>a.id===id)&&fields(v,['status','route','date','note','evidence','routeDate','routeSource','routePath','owner'])&&API_STATES.includes(v.status)&&API_ROUTE.includes(v.route)&&(!v.date||date(v.date))&&(!v.routeDate||date(v.routeDate)))));}
+function validBackendChecks(v){return v===undefined||(object(v)&&Object.entries(v).every(([id,st])=>BE_DATA.apis.some(a=>a.id===id)&&object(st)&&Object.entries(st).every(([key,val])=>BE_STAGES.some(([k])=>k===key)&&typeof val==='boolean')));}
+function valid(s){return object(s)&&validBackendChecks(s.backendChecks)&&s.version===2&&Number.isSafeInteger(s.revision)&&s.revision>=1&&array(s.reports,validReport)&&unique(s.reports)&&array(s.tasks,t=>fields(t,['id','week','owner','title','priority','status','due','criteria','dependency','note'])&&date(t.week)&&(!t.due||date(t.due))&&taskStates.includes(t.status))&&unique(s.tasks)&&array(s.deliverables,d=>fields(d,['id','phase','title','status','due','owner','note'])&&Number.isInteger(d.week)&&d.week>=1&&d.week<=8&&(!d.due||date(d.due))&&docStates.includes(d.status))&&unique(s.deliverables)&&array(s.meetings,m=>fields(m,['id','date','type','title','time','participants','status','agenda','decisions','actions','note'])&&date(m.date))&&unique(s.meetings)&&array(s.questions,q=>fields(q,['id','week','owner','category','question','answer','evidence','status','note'])&&date(q.week)&&qaStates.includes(q.status))&&unique(s.questions)&&(s.apiChecks===undefined||(object(s.apiChecks)&&Object.entries(s.apiChecks).every(([id,v])=>API_CATALOG.some(a=>a.id===id)&&fields(v,['status','route','date','note','evidence','routeDate','routeSource','routePath','owner'])&&API_STATES.includes(v.status)&&API_ROUTE.includes(v.route)&&(!v.date||date(v.date))&&(!v.routeDate||date(v.routeDate)))));}
 let state=bundled;try{const saved=JSON.parse(localStorage.getItem(KEY)||'null');if(valid(saved)&&saved.revision>=bundled.revision)state=saved;}catch{}
 let view='dashboard',selected=latest()?.id||weekDates[0][0],filters={};
 function latest(){return [...state.reports].sort((a,b)=>b.start.localeCompare(a.start))[0];}
@@ -1638,8 +3377,8 @@ function metric(m){const p=add(el('div','metric'),el('div','metric-label',m.labe
 function compact(label,sub,end){return add(el('div','compact-row'),add(el('div','grow'),el('strong','',label),el('small','',sub)),end);}
 function roleSelect(value,fn){return optSelect([['all','전체 담당'],...roles.map(x=>[x,x])],value,fn,'담당자 필터');}
 function navigate(v,w){if(!menu.some(m=>m[0]===v))return;if(w)selected=w;view=v;filters={};render();window.scrollTo({top:0,behavior:'instant'});}
-function renderNav(){const nav=$('nav');nav.replaceChildren();const group=navGroups.find(g=>g.ids.includes(view));for(const g of navGroups){const b=add(el('button','nav-btn'+(g===group?' active':'')),navIcon(g.icon),el('span','',g.name));b.type='button';if(g===group)b.setAttribute('aria-current','page');b.onclick=()=>navigate(g.ids[0]);nav.append(b);}const a=$('archive');a.replaceChildren();for(const id of group.ids){const b=button(menu.find(m=>m[0]===id)[2],()=>navigate(id),'sub-btn'+(view===id?' active':''));if(view===id)b.setAttribute('aria-current','page');a.append(b);}if(group.ids.length===1){a.replaceChildren(el('span','status-label',view==='dashboard'?'프로젝트 현황 · 8주차 공식 일정':view==='analysis'?'등록 데이터 기준 · 집계 지표':view==='tasks'?'작업 대장 · 담당자별 실행 항목':view==='apis'?'API V08 · 완료 체크리스트':'공식 산출물 관리'));}const vs=$('viewSelect'),ws=$('weekSelect');vs.replaceChildren(...menu.map(([id,n,t])=>{const o=el('option','',t);o.value=id;return o;}));vs.value=view;document.querySelector('.week-control').hidden=['tasks','schedule','meetings','mentor','apis'].includes(view);ws.replaceChildren(...weekOptions().map(w=>{const o=el('option','',weekLabel(w));o.value=w;return o;}));ws.value=selected;$('headerDate').textContent='최근 기록: '+(latest()?.updated.split(' ')[0]||'미등록');}
-function render(){renderNav();const root=$('content');root.replaceChildren();({dashboard:renderDashboard,analysis:renderAnalysis,weekly:renderWeekly,team:renderTeam,tasks:renderTasks,schedule:renderSchedule,meetings:renderMeetings,mentor:renderMentor,risks:renderRisks,apis:renderApis}[view])(root);}
+function renderNav(){const nav=$('nav');nav.replaceChildren();const group=navGroups.find(g=>g.ids.includes(view));for(const g of navGroups){const b=add(el('button','nav-btn'+(g===group?' active':'')),navIcon(g.icon),el('span','',g.name));b.type='button';if(g===group)b.setAttribute('aria-current','page');b.onclick=()=>navigate(g.ids[0]);nav.append(b);}const a=$('archive');a.replaceChildren();for(const id of group.ids){const b=button(menu.find(m=>m[0]===id)[2],()=>navigate(id),'sub-btn'+(view===id?' active':''));if(view===id)b.setAttribute('aria-current','page');a.append(b);}if(group.ids.length===1){a.replaceChildren(el('span','status-label',view==='dashboard'?'프로젝트 현황 · 8주차 공식 일정':view==='analysis'?'등록 데이터 기준 · 집계 지표':view==='tasks'?'작업 대장 · 담당자별 실행 항목':view==='apis'?'API V08 · 완료 체크리스트':'공식 산출물 관리'));}const vs=$('viewSelect'),ws=$('weekSelect');vs.replaceChildren(...menu.map(([id,n,t])=>{const o=el('option','',t);o.value=id;return o;}));vs.value=view;document.querySelector('.week-control').hidden=['tasks','schedule','meetings','mentor','apis','backendDetail'].includes(view);ws.replaceChildren(...weekOptions().map(w=>{const o=el('option','',weekLabel(w));o.value=w;return o;}));ws.value=selected;$('headerDate').textContent='최근 기록: '+(latest()?.updated.split(' ')[0]||'미등록');}
+function render(){renderNav();const root=$('content');root.replaceChildren();({dashboard:renderDashboard,analysis:renderAnalysis,weekly:renderWeekly,team:renderTeam,tasks:renderTasks,schedule:renderSchedule,meetings:renderMeetings,mentor:renderMentor,risks:renderRisks,apis:renderApis,backendDetail:renderBackendDetail}[view])(root);}
 function overview(r){return r?table(['분야','주요 진행 내용','상태'],r.areas.map(a=>[a[0],a[1],pill(a[2])])):empty('주간 보고서가 없습니다.');}
 const categories=[{label:'완료',cls:'c-done',match:t=>t.status==='완료'},{label:'진행·검토',cls:'c-work',match:t=>['진행 중','검토 중'].includes(t.status)},{label:'차단',cls:'c-block',match:t=>t.status==='차단'},{label:'예정',cls:'c-todo',match:t=>t.status==='예정'},{label:'보류',cls:'c-hold',match:t=>t.status==='보류'}];
 function goTasks(week,owner='all',status='all'){selected=week;view='tasks';filters={week,owner,status};render();window.scrollTo({top:0,behavior:'instant'});}
@@ -1721,6 +3460,59 @@ function renderApis(root){
     }
   }
   update();
+}
+
+// Backend register: route/code existence and PR merge are separate from all runtime verification.
+const beGroup=id=>BE_DATA.groups.find(g=>g.id===id);
+const beUnique=arr=>[...new Set(arr)];
+const beBaseline={backend:true,unit:false,integration:false,pr:true,frontend:false,live:false,postgres:false,final:false};
+const beChecked=(a,key)=>state.backendChecks?.[a.id]?.[key]??beBaseline[key];
+function beSave(a,key,value){state.backendChecks??={};state.backendChecks[a.id]??={};state.backendChecks[a.id][key]=value;return persist();}
+function beLink(label,url){const a=el('a','be-link',label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a;}
+const beFileLink=p=>beLink(p.split('/').pop(),BE_DATA.repo+'/blob/dev/'+p.split('/').map(encodeURIComponent).join('/'));
+const beIssueLink=n=>beLink('#'+n,BE_DATA.repo+'/issues/'+n);
+const bePrLink=n=>beLink('#'+n,BE_DATA.repo+'/pull/'+n);
+function beLinks(items,make){const x=el('div','be-prlinks');items.forEach(i=>x.append(make(i)));return x;}
+function bePlain(headers,rows){const t=el('table','be-plain-table'),h=el('thead'),hr=el('tr'),b=el('tbody');headers.forEach(x=>hr.append(el('th','',x)));h.append(hr);for(const row of rows){const tr=el('tr');for(const item of row){const td=el('td');if(item instanceof Node)td.append(item);else td.textContent=item;tr.append(td);}b.append(tr);}t.append(h,b);return add(el('div','be-table-wrap'),t);}
+function beFiles(paths){const t=el('table','be-file-table'),h=el('thead'),hr=el('tr'),b=el('tbody');['파일명 / 경로','구분','역할 / 검증 대상','이슈'].forEach(x=>hr.append(el('th','',x)));h.append(hr);for(const p of beUnique(paths)){const f=BE_DATA.files[p];if(!f)continue;const tr=el('tr');tr.append(add(el('td'),beFileLink(p),el('small','',p)),el('td','',f.kind),el('td','',f.role),add(el('td'),beLinks(f.issues,beIssueLink)));b.append(tr);}t.append(h,b);return t;}
+function beFold(title,paths,term=''){const uniq=beUnique(paths),d=el('details','be-file-fold'),matches=term?uniq.filter(p=>p.toLowerCase().includes(term)||BE_DATA.files[p].role.toLowerCase().includes(term)):[];d.append(el('summary','',`${title} (${uniq.length}개${matches.length?' · 검색 일치 '+matches.length+'개':''})`),beFiles(uniq));return d;}
+function beStatus(a){const n=BE_STAGES.filter(([k])=>beChecked(a,k)).length;return `${n}/8 확인`;}
+function beApiPaths(a){const groups=BE_DATA.groups.filter(g=>a.issues.includes(g.issue));return beUnique([...a.primary,...groups.flatMap(g=>[...g.files,...g.tests,...g.docs,...g.extra])]);}
+function beApiDetail(a,term,onStage){const groups=BE_DATA.groups.filter(g=>a.issues.includes(g.issue)),root=el('div','be-detail');root.append(el('h3','','Endpoint 및 주요 개발 내용'),el('code','be-path',`${a.method} ${a.path}`),el('p','',a.detail),add(el('div','be-prlinks'),el('span','be-mini','관련 이슈'),...a.issues.map(beIssueLink),el('span','be-mini','관련 PR'),...groups.map(g=>bePrLink(g.pr))));
+const source=el('p','be-mini','기준 커밋에서 외부 라우터 등록을 확인했습니다. 구현 체크는 코드 존재 및 제공된 개발 내역 기준이며 실제 기능 전체의 실행 검증을 의미하지 않습니다.');root.append(source,el('h3','','단계별 확인 체크리스트'));
+const checks=el('div','be-checks');for(const [key,label] of BE_STAGES){const cb=el('input');cb.type='checkbox';cb.checked=beChecked(a,key);cb.setAttribute('aria-label',`${a.id} ${label}`);const info=el('small','',cb.checked?(key==='backend'?'코드 확인':key==='pr'?'머지 확인':'확인됨'):'미확인');const lab=add(el('label','be-check'),cb,add(el('span'),el('strong','',label),info));cb.onchange=()=>{const ok=beSave(a,key,cb.checked);info.textContent=cb.checked?'확인됨':'미확인';if(!ok)info.textContent+=' · 저장 실패';onStage();};checks.append(lab);}root.append(checks,el('p','be-mini','체크는 독립적으로 저장됩니다. PR 머지 또는 코드 존재가 테스트, 실제 모델, 공용 DB, 최종 서비스 검증의 완료를 뜻하지 않습니다.'));
+root.append(beFold('주요 연결 소스코드',a.primary,term));
+const related=beUnique(groups.flatMap(g=>[...g.files,...g.extra])).filter(p=>!a.primary.includes(p));if(related.length)root.append(beFold('관련 모듈 및 공통 변경 파일',related,term));
+const tests=beUnique(groups.flatMap(g=>g.tests));if(tests.length)root.append(beFold('관련 테스트 코드 · 이슈 단위 참조',tests,term));const docs=beUnique(groups.flatMap(g=>g.docs));if(docs.length)root.append(beFold('개발 문서',docs,term));
+root.append(el('p','be-mini','파일 역할 및 API별 주요 파일 연결은 제공 명세를 바탕으로 정리했습니다. 관련 테스트 파일의 존재와 개별 API 테스트 통과는 별개입니다.'));if(a.id==='TBD-WEIGHTS-LAST')root.append(el('div','be-notice','0015_weights_created_at.py 마이그레이션 정의는 작성 완료. 공용 DB 적용 여부는 미검증 상태입니다.'));if(a.group==='recommend')root.append(el('div','be-notice','실제 거래 데이터 + MOCK HTTP E2E는 통과로 보고되었습니다. 통근·생활시설 평가는 MOCK이며 LIVE 모델 및 운영 DB 검증은 별도입니다.'));return root;}
+function renderBackendDetail(host){
+ const root=el('div','be-register');host.append(root);
+ root.append(heading('BACKEND DEVELOPMENT / 2026-12-29','백엔드 개발 현황 및 소스코드 명세','회원 맞춤형 주거지역 추천 · 이슈 #160–164 · 외부 API 22개 · 담당자 안효원'));
+ const meta=el('div','be-meta');meta.append(add(el('span'),el('strong','','기준일 '),el('span','',BE_DATA.date)),add(el('span'),el('strong','','브랜치 '),beLink('dev',BE_DATA.repo+'/tree/dev')),add(el('span'),el('strong','','커밋 '),beLink(BE_DATA.commit,BE_DATA.repo+'/commit/'+BE_DATA.commit)),beLink('팀 GitHub',BE_DATA.repo));root.append(meta);
+ const kpis=el('div','be-kpis');for(const [label,val,note] of [['신규 API','2개','TBD ID 유지'],['기존 개선·연동','20개','기존 ID 유지'],['전체 관리 대상','22개','외부 REST API'],['머지 완료 PR','5개','2026.12.29'],['백엔드 단위 테스트','570 passed','제공된 실행 결과'],['실거래 + MOCK E2E','PASS','1 passed · LIVE 아님']])kpis.append(add(el('div','be-kpi'),el('small','',label),el('strong','',val),el('span','',note)));root.append(kpis,el('div','be-notice','기준 커밋에서 22개 외부 라우터 등록 및 PR 5건의 머지를 확인했습니다. 단위·통합 테스트 집계와 개별 API별 검증은 구분합니다. LIVE 모델·운영 데이터·PostgreSQL 연동 및 최종 서비스 검증은 아직 미확인입니다.'));
+ let tab=filters.beTab||'all',q=filters.beQ||'',owner=filters.beOwner||'all',status=filters.beStatus||'all';let opened=new Set();const nav=el('div','be-nav'),area=el('div'),summary=el('div','be-summary');const cats=[['all','전체 API'],...BE_DATA.groups.map(g=>[g.id,g.title]),['common','공통 모델 연동 및 Worker'],['tests','테스트 및 개발 문서'],['remaining','미완료 작업']];
+ if(!cats.some(([k])=>k===tab))tab='all';root.append(nav,summary,area);
+ function summaryUpdate(){const n=BE_DATA.apis.length,counts=BE_STAGES.map(([k,label])=>[label,BE_DATA.apis.filter(a=>beChecked(a,k)).length]);summary.replaceChildren(el('strong','',`외부 API ${n}개`),...counts.map(([label,count])=>add(el('span'),el('span','',label+' '),el('strong','be-count',`${count}/${n}`))),el('span','be-mini','전체 체크리스트와 독립 관리 · 파일 경로 기준 중복 제거 '+Object.keys(BE_DATA.files).length+'개'));}
+ function keep(){filters={beTab:tab,beQ:q,beOwner:owner,beStatus:status};}
+ function navUpdate(){nav.replaceChildren(...cats.map(([id,label])=>{const b=button(label,()=>{tab=id;opened.clear();keep();draw();},id===tab?'active':'');b.setAttribute('aria-pressed',String(tab===id));return b;}));}
+ function matchesStatus(a){if(status==='all')return true;if(status==='final-unverified')return !beChecked(a,'final');if(status==='incomplete')return BE_STAGES.some(([k])=>!beChecked(a,k));if(status==='all-confirmed')return BE_STAGES.every(([k])=>beChecked(a,k));const [key,flag]=status.split(':');return beChecked(a,key)===(flag==='yes');}
+ function apiMatches(a){const term=q.trim().toLowerCase();return (tab==='all'||a.group===tab||BE_DATA.groups.some(g=>g.id===tab&&a.issues.includes(g.issue)))&&(owner==='all'||a.owner===owner)&&matchesStatus(a)&&(!term||`${a.id} ${a.feature} ${a.path} ${a.detail} ${a.kind} ${a.issues.map(n=>'#'+n).join(' ')} ${beApiPaths(a).map(p=>p+' '+BE_DATA.files[p].role).join(' ')}`.toLowerCase().includes(term));}
+ function renderList(out){const rows=BE_DATA.apis.filter(apiMatches);const count=area.querySelector('.be-result-count');if(count)count.textContent=`${rows.length} / ${BE_DATA.apis.length}개`;out.replaceChildren();if(!rows.length){out.append(el('div','be-empty','검색 조건에 맞는 API가 없습니다.'));return;}
+ const t=el('table','be-api-table');const colgroup=el('colgroup');for(const width of ['18%','28%','24%','9%','10%','11%']){const c=el('col');c.style.width=width;colgroup.append(c);}const thead=el('thead'),hr=el('tr');['API 번호','Method / Endpoint','기능 / 주요 개발 내용','개발 구분','관련 이슈','확인 상태'].forEach(x=>hr.append(el('th','',x)));thead.append(hr);const body=el('tbody');
+ for(const g of BE_DATA.groups){const items=rows.filter(a=>a.group===g.id);if(!items.length)continue;const gr=el('tr','be-group'),td=el('td','',`${g.title} · ${items.length}개`);td.colSpan=6;gr.append(td);body.append(gr);
+ for(const a of items){const tr=el('tr','be-api-row'),dt=el('tr','be-detail-row'),cell=el('td','be-detail-cell'),toggle=el('button','be-api-toggle'),arrow=el('span','','▸'),stateCell=el('span','be-status',beStatus(a));toggle.type='button';toggle.append(arrow,document.createTextNode(a.id));toggle.setAttribute('aria-label',`${a.id} ${a.feature} 상세 보기`);const detailId='be-api-detail-'+a.id;cell.id=detailId;cell.colSpan=6;toggle.setAttribute('aria-controls',detailId);dt.append(cell);dt.hidden=true;function refreshState(){stateCell.textContent=beStatus(a);stateCell.classList.toggle('confirmed',beChecked(a,'backend')&&beChecked(a,'pr'));summaryUpdate();if(!apiMatches(a))renderList(out);}
+ function expand(v){tr.setAttribute('aria-expanded',String(v));toggle.setAttribute('aria-expanded',String(v));arrow.textContent=v?'▾':'▸';dt.hidden=!v;if(v){opened.add(a.id);if(!cell.firstChild)cell.append(beApiDetail(a,q.trim().toLowerCase(),refreshState));}else opened.delete(a.id);}
+ toggle.onclick=e=>{e.stopPropagation();expand(dt.hidden);};tr.onclick=e=>{if(e.target.closest('a,button,input,label'))return;expand(dt.hidden);};tr.append(add(el('td'),toggle,a.id.startsWith('TBD-')?el('span','be-tbd','정식 번호 미확정'):null),add(el('td'),el('span','be-method',a.method),el('code','',a.path)),add(el('td'),el('strong','',a.feature),el('div','be-mini',a.detail)),el('td','',a.kind),add(el('td'),beLinks(a.issues,beIssueLink)),add(el('td'),stateCell));body.append(tr,dt);expand(opened.has(a.id));stateCell.classList.toggle('confirmed',beChecked(a,'backend')&&beChecked(a,'pr'));}
+ }
+ t.append(colgroup,thead,body);out.append(add(el('div','be-table-wrap'),t));}
+ function commonView(){area.append(el('h2','be-subhead','내부 모델 API 호출 · 외부 API 22개에 미포함'),bePlain(['내부 ID','Method / Endpoint','기능','호출 파일','검증 상태'],BE_DATA.internal.map(([id,m,p,f,code,st])=>[id,add(el('div'),el('span','be-method',m),el('code','be-path',p)),f,beFileLink(code),st])),el('p','be-mini','위 목록은 해당 작업 범위의 내부 호출 관련 항목이며 내부 API 전체 18개 목록은 기존 API 체크리스트에서 조회할 수 있습니다.'),el('h2','be-subhead','공통 모델 연동'),beFold('모델 Client 및 Tool 계약',BE_DATA.integrations),el('h2','be-subhead','서버 공통 및 Worker'),beFold('서버 설정 및 Worker 파일',BE_DATA.common),el('div','be-notice','실제 모델 서버 LIVE 연동과 Worker PostgreSQL 동시성 검증은 미완료입니다. 마이그레이션 파일 작성은 완료되었으나 공용 DB 적용은 확인되지 않았습니다.'));}
+ function testView(){const groups=BE_DATA.groups;area.append(el('h2','be-subhead','테스트 및 데이터 검증 성과'),bePlain(['검증 항목','제공된 결과'],BE_DATA.results),el('div','be-notice','실제 거래 데이터를 활용했으나 통근 및 생활시설 평가는 MOCK입니다. 위 결과는 사용자 제공 실행 로그 집계이며 개별 API의 통과 여부나 전체 운영 검증을 입증하지 않습니다.'),el('h2','be-subhead','테스트 코드'),beFold('단위 테스트 파일',BE_DATA.tests.filter(p=>p.startsWith('backend/tests/unit/'))),beFold('통합 및 E2E 테스트 파일',BE_DATA.tests.filter(p=>p.startsWith('backend/tests/integration/'))),el('h2','be-subhead','개발 문서'),beFold('API 개발 문서',BE_DATA.docs));}
+ function historyView(){area.append(el('h2','be-subhead','GitHub 개발 이력 · 2026-12-29 KST'),bePlain(['작업 번호','PR','작업명','상태','머지 시각'],BE_DATA.prs.map(p=>[beIssueLink(p.issue),p.pr?bePrLink(p.pr):'미등록',p.title,p.status,p.time])),el('p','be-mini','PR 5건의 실제 머지 시각을 GitHub에서 확인했습니다. 머지 여부와 최종 기능 검증은 별도입니다.'));}
+ function remainingView(){area.append(el('h2','be-subhead','남은 작업 및 검증 대기'),bePlain(['작업','상태'],BE_DATA.remaining.map(([t,s])=>[t.startsWith('#165')?add(el('span'),beIssueLink(165),document.createTextNode(' 회원 추천 전체 E2E')):t,s])),el('div','be-notice','추천 전체 E2E(#165), LIVE 모델, 실제 좌표·통근·생활시설, 운영 승인, PostgreSQL 및 최종 회귀 테스트가 남아 있습니다.'));historyView();}
+ function draw(){keep();navUpdate();summaryUpdate();area.replaceChildren();if(tab==='common'){commonView();return;}if(tab==='tests'){testView();return;}if(tab==='remaining'){remainingView();return;}
+ const bar=el('div','be-filters'),out=el('div');const search=el('input');search.type='search';search.placeholder='API 번호 · 기능명 · 파일명 검색';search.value=q;search.setAttribute('aria-label','API 번호, 기능명, 파일명 검색');search.oninput=()=>{q=search.value;keep();renderList(out);};
+ bar.append(search,optSelect([['all','전체 담당자'],[BE_DATA.owner,BE_DATA.owner]],owner,v=>{owner=v;keep();renderList(out);},'담당자 필터'),optSelect([['all','전체 개발 상태'],['incomplete','미확인 단계 있음'],['all-confirmed','8단계 모두 확인'],['final-unverified','최종 검증 미확인'],...BE_STAGES.flatMap(([k,label])=>[[k+':yes',label+' 확인'],[k+':no',label+' 미확인']])],status,v=>{status=v;keep();renderList(out);},'개발 상태 필터'),el('span','be-result-count be-mini',''));area.append(bar,out,el('p','be-mini','API 행을 펼치면 8개 확인 단계와 파일 목록을 조회할 수 있습니다. 각 파일은 dev 브랜치의 경로를 열며, 기준 커밋은 상단 링크에서 확인할 수 있습니다. 기존 API 체크리스트는 자동 변경하지 않습니다. 체크는 브라우저에 저장되며 HTML 내보내기 후 GitHub 반영 시 팀원과 공유됩니다.'));renderList(out);if(tab==='all')historyView();}
+ draw();
 }
 
 if(!valid(bundled)){document.getElementById('content').textContent='초기 데이터 형식 오류';}else render();
